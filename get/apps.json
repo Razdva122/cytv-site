@@ -7,7 +7,7 @@
       "requirements": {
         "webosRelease": ">=5.0"
       },
-      "shortDescription": "<p>For TVs with root access. Check compatibility and set up Home.</p>",
+      "shortDescription": "<p>For rooted TVs. Install Clean Your TV and configure the Home button.</p>",
       "title": "CYTV Root Setup"
     },
     {
@@ -17,7 +17,7 @@
       "requirements": {
         "webosRelease": ">=9.0"
       },
-      "shortDescription": "<p>For TVs without root. Install Home and Helper with Developer Mode.</p>",
+      "shortDescription": "<p>For TVs without root. Install Home and Helper through Homebrew Channel.</p>",
       "title": "CYTV No-root Setup"
     }
   ]
