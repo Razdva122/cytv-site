@@ -1,0 +1,24 @@
+{
+  "packages": [
+    {
+      "iconUri": "https://razdva122.github.io/clean-your-tv-lg-webos/homebrew/installers/root.png",
+      "id": "io.github.razdva122.cytvinstaller",
+      "manifestUrl": "https://razdva122.github.io/clean-your-tv-lg-webos/homebrew/installers/root.json",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "shortDescription": "<p>For TVs with root access. Check compatibility and set up Home.</p>",
+      "title": "CYTV Root Setup"
+    },
+    {
+      "iconUri": "https://razdva122.github.io/clean-your-tv-lg-webos/homebrew/installers/no-root.png",
+      "id": "io.github.razdva122.cytvdesktopsetup",
+      "manifestUrl": "https://razdva122.github.io/clean-your-tv-lg-webos/homebrew/installers/no-root.json",
+      "requirements": {
+        "webosRelease": ">=9.0"
+      },
+      "shortDescription": "<p>For TVs without root. Install Home and Helper with Developer Mode.</p>",
+      "title": "CYTV No-root Setup"
+    }
+  ]
+}
