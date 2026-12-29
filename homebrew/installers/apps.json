@@ -2,7 +2,7 @@
   "packages": [
     {
       "iconUri": "https://cytv.click/get/root.png",
-      "id": "io.github.razdva122.cytvinstaller",
+      "id": "click.cytv.installer",
       "manifestUrl": "https://cytv.click/get/root.json",
       "requirements": {
         "webosRelease": ">=5.0"
@@ -12,7 +12,7 @@
     },
     {
       "iconUri": "https://cytv.click/get/no-root.png",
-      "id": "io.github.razdva122.cytvdesktopsetup",
+      "id": "click.cytv.setup",
       "manifestUrl": "https://cytv.click/get/no-root.json",
       "requirements": {
         "webosRelease": ">=9.0"

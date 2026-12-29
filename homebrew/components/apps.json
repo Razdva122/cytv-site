@@ -2,7 +2,7 @@
   "packages": [
     {
       "iconUri": "https://cytv.click/ipk/home.png",
-      "id": "io.github.razdva122.cytvhome",
+      "id": "click.cytv.home",
       "manifestUrl": "https://cytv.click/ipk/home.json",
       "requirements": {
         "webosRelease": ">=9.0"
@@ -12,7 +12,7 @@
     },
     {
       "iconUri": "https://cytv.click/ipk/helper.png",
-      "id": "io.github.razdva122.cytvhelper",
+      "id": "click.cytv.helper",
       "manifestUrl": "https://cytv.click/ipk/helper.json",
       "requirements": {
         "webosRelease": ">=9.0"
