@@ -1,0 +1,16 @@
+{
+  "appDescription": "Install CYTV Home and CYTV Helper using Developer Mode and Homebrew Channel.",
+  "iconUri": "https://cytv.click/get/no-root.png",
+  "id": "io.github.razdva122.cytvdesktopsetup",
+  "installedSize": 318838,
+  "ipkHash": {
+    "sha256": "58ac0b0ee85aa404e66ddbd45f07200ece4213c4dcc4aab67f887cdc95766fc7"
+  },
+  "ipkSize": 109882,
+  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/homebrew-no-root-1.0.1/io.github.razdva122.cytvdesktopsetup_1.0.1_all.ipk",
+  "rootRequired": false,
+  "sourceUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos",
+  "title": "CYTV No-root Setup",
+  "type": "web",
+  "version": "1.0.1"
+}

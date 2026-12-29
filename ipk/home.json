@@ -1,0 +1,16 @@
+{
+  "appDescription": "Install Home, then install and open 2. CYTV Helper.",
+  "iconUri": "https://cytv.click/ipk/home.png",
+  "id": "io.github.razdva122.cytvhome",
+  "installedSize": 38800511,
+  "ipkHash": {
+    "sha256": "30cacdbde99b2bfeb1aecad5c95f7993b920229cae505593059a15ec3658c698"
+  },
+  "ipkSize": 32818722,
+  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/homebrew-no-root-1.0.1/io.github.razdva122.cytvhome_1.29.0_all.ipk",
+  "rootRequired": false,
+  "sourceUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos",
+  "title": "1. CYTV Home",
+  "type": "web",
+  "version": "1.29.0"
+}

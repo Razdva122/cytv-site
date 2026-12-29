@@ -1,6 +1,6 @@
 {
   "appDescription": "Install Clean Your TV on an already-rooted TV. Setup offers the No-root edition when Root is incompatible and No-root checks pass. Installer updates are separate from product updates.",
-  "iconUri": "https://raw.githubusercontent.com/Razdva122/clean-your-tv-lg-webos/97e7bcd473b876a691bcf8850bb395e0b42e5389/assets/icons/setup-root.png",
+  "iconUri": "https://cytv.click/get/root.png",
   "id": "io.github.razdva122.cytvinstaller",
   "installedSize": 216071484,
   "ipkHash": {

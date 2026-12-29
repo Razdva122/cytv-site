@@ -1,6 +1,6 @@
 {
   "appDescription": "Install CYTV Home and CYTV Helper using Developer Mode and Homebrew Channel.",
-  "iconUri": "https://razdva122.github.io/clean-your-tv-lg-webos/homebrew/installers/no-root.png",
+  "iconUri": "https://cytv.click/get/no-root.png",
   "id": "io.github.razdva122.cytvdesktopsetup",
   "installedSize": 318838,
   "ipkHash": {
