@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LG webOS 런처와 홈 화면 가이드 | Clean Your TV — LG webOS</title><meta name="description" content="LG webOS 런처의 설치, 홈 화면 설정과 복구 방법을 알아보세요."><link rel="canonical" href="https://cytv.click/ko/articles/"><link rel="alternate" hreflang="en" href="https://cytv.click/en/articles/"><link rel="alternate" hreflang="de" href="https://cytv.click/de/articles/"><link rel="alternate" hreflang="es" href="https://cytv.click/es/articles/"><link rel="alternate" hreflang="pt-BR" href="https://cytv.click/pt-BR/articles/"><link rel="alternate" hreflang="fr" href="https://cytv.click/fr/articles/"><link rel="alternate" hreflang="it" href="https://cytv.click/it/articles/"><link rel="alternate" hreflang="ko" href="https://cytv.click/ko/articles/"><link rel="alternate" hreflang="hi" href="https://cytv.click/hi/articles/"><link rel="alternate" hreflang="pl" href="https://cytv.click/pl/articles/"><link rel="alternate" hreflang="ru" href="https://cytv.click/ru/articles/"><link rel="alternate" hreflang="zh-Hans" href="https://cytv.click/zh-Hans/articles/"><link rel="alternate" hreflang="zh-Hant" href="https://cytv.click/zh-Hant/articles/"><link rel="alternate" hreflang="cs" href="https://cytv.click/cs/articles/"><link rel="alternate" hreflang="x-default" href="https://cytv.click/en/articles/"><link rel="icon" type="image/svg+xml" href="/assets/symbol-color.svg"><meta property="og:type" content="website"><meta property="og:title" content="LG webOS 런처와 홈 화면 가이드 | Clean Your TV — LG webOS"><meta property="og:description" content="LG webOS 런처의 설치, 홈 화면 설정과 복구 방법을 알아보세요."><meta property="og:url" content="https://cytv.click/ko/articles/"><meta property="og:image" content="https://cytv.click/assets/classic.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#202022"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cytv.click/#website","url":"https://cytv.click/","name":"Clean Your TV","inLanguage":["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"]},{"@type":"WebPage","@id":"https://cytv.click/ko/articles/#webpage","url":"https://cytv.click/ko/articles/","name":"LG webOS 런처와 홈 화면 가이드 | Clean Your TV — LG webOS","description":"LG webOS 런처의 설치, 홈 화면 설정과 복구 방법을 알아보세요.","inLanguage":"ko","isPartOf":{"@id":"https://cytv.click/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://cytv.click/ko/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://cytv.click/ko/articles/"}]}]}</script><script>(function(){const locales = ["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"];
+const base = "/";
+const root = false;
+
+      const languageKey = 'cytv-website-language';
+      function browserLocale(value) {
+        const tag = String(value).toLowerCase();
+        const exact = locales.find((code) => code.toLowerCase() === tag);
+        if (exact) return exact;
+        const parts = tag.split('-');
+        if (parts[0] === 'zh') {
+          if (parts.includes('hant')) return 'zh-Hant';
+          if (parts.includes('hans')) return 'zh-Hans';
+          return parts.some((part) => ['tw', 'hk', 'mo'].includes(part))
+            ? 'zh-Hant'
+            : 'zh-Hans';
+        }
+        return locales.find((code) => code.toLowerCase().split('-')[0] === parts[0]);
+      }
+      if (root) {
+        if (location.hash === '#root' || location.hash === '#no-root') {
+          location.replace(base + 'demo/' + location.search + location.hash);
+        } else {
+          let saved;
+          try { saved = localStorage.getItem(languageKey); } catch {}
+          const languages = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language];
+          const selected = locales.includes(saved)
+            ? saved
+            : languages.map(browserLocale).find(Boolean) || 'en';
+          location.replace(base + selected + '/' + location.search + location.hash);
+        }
+      }
+      document.addEventListener('click', (event) => {
+        const link = event.target instanceof Element
+          ? event.target.closest('.languages a[hreflang]')
+          : null;
+        const selected = link?.getAttribute('hreflang');
+        if (locales.includes(selected)) {
+          try { localStorage.setItem(languageKey, selected); } catch {}
+        }
+      });
+    })();</script><link rel="stylesheet" href="/_astro/404.DdzB90W-.css"><link rel="stylesheet" href="/_astro/index.BTpCdUi8.css"></head><body><header class="site-header"><div class="header-inner"><a class="skip skip-link" href="#content">본문으로 이동</a><a class="brand" href="/ko/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70"></a><nav class="primary-nav" aria-label="Clean Your TV 알아보기"><a href="/ko/">홈</a><a href="/ko/install/">설치</a><a href="/ko/editions/">Root와 No-root</a><a href="/ko/compatibility/">호환성</a><a href="/ko/themes/">테마</a><a href="/ko/help/">도움말 및 복구</a><a href="/ko/articles/" aria-current="page">가이드</a></nav><details class="mobile-menu" name="site-navigation"><summary>메뉴</summary><nav aria-label="Clean Your TV 알아보기"><a href="/ko/">홈</a><a href="/ko/install/">설치</a><a href="/ko/editions/">Root와 No-root</a><a href="/ko/compatibility/">호환성</a><a href="/ko/themes/">테마</a><a href="/ko/help/">도움말 및 복구</a><a href="/ko/articles/" aria-current="page">가이드</a></nav></details><details class="languages" name="site-navigation"><summary>언어: <span>한국어</span></summary><nav aria-label="언어"><a href="/en/articles/" hreflang="en" lang="en">English</a><a href="/de/articles/" hreflang="de" lang="de">Deutsch</a><a href="/es/articles/" hreflang="es" lang="es">Español</a><a href="/pt-BR/articles/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/articles/" hreflang="fr" lang="fr">Français</a><a href="/it/articles/" hreflang="it" lang="it">Italiano</a><a href="/ko/articles/" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="/hi/articles/" hreflang="hi" lang="hi">हिन्दी</a><a href="/pl/articles/" hreflang="pl" lang="pl">Polski</a><a href="/ru/articles/" hreflang="ru" lang="ru">Русский</a><a href="/zh-Hans/articles/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-Hant/articles/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/cs/articles/" hreflang="cs" lang="cs">Čeština</a></nav></details></div></header><main id="content" tabindex="-1"><article class="editorial-index shell"><header><nav class="breadcrumbs" aria-label="홈 / 가이드"><ol><li><a href="/ko/">홈</a></li><li><span aria-current="page">가이드</span></li></ol></nav><h1>LG webOS 런처와 홈 화면 가이드</h1><p class="lead">LG webOS 런처의 설치, 홈 화면 설정과 복구 방법을 알아보세요.</p></header><ul class="article-list"><li><a class="featured-screen" href="/ko/articles/change-lg-webos-home-screen/" tabindex="-1" aria-hidden="true"><img src="/assets/liquid-glass.jpg" alt="" width="960" height="540" fetchpriority="high"></a><div><h2><a href="/ko/articles/change-lg-webos-home-screen/">LG webOS TV의 홈 화면을 바꾸는 방법<span aria-hidden="true"> ↗</span></a></h2><p>Clean Your TV로 LG webOS 홈 화면을 꾸며 보세요. 런처가 바꾸는 부분, 에디션 선택 방법과 설치 전 확인 사항을 알아봅니다.</p><a class="text-link" href="/ko/articles/change-lg-webos-home-screen/">안내서 읽기</a></div></li><li><div><h2><a href="/ko/articles/lg-tv-home-screen-ads/">LG TV 홈 화면 광고와 대체 런처로 달라지는 점<span aria-hidden="true"> ↗</span></a></h2><p>Clean Your TV에서 보이지 않는 LG TV 홈 화면 홍보 항목과 그대로 남는 광고를 구분하고, 펌웨어를 바꾸지 않고 간결한 런처를 살펴보세요.</p></div></li><li><div><h2><a href="/ko/articles/root-vs-no-root/">LG webOS 런처의 Root와 No-root 비교<span aria-hidden="true"> ↗</span></a></h2><p>LG webOS TV에 맞는 Clean Your TV 에디션을 선택하세요. 설치 전 접근 권한, 개발자 모드 유지, Home 조작과 복구 방법을 비교합니다.</p></div></li><li><div><h2><a href="/ko/articles/lg-developer-mode/">No-root webOS 런처를 위한 LG 개발자 모드<span aria-hidden="true"> ↗</span></a></h2><p>Clean Your TV No-root에 LG 개발자 모드가 필요한 이유, 세션 만료가 직접 설치한 앱에 미치는 영향과 런처가 사라졌을 때 확인할 사항을 알아봅니다.</p></div></li></ul></article></main><footer class="site-footer"><a class="footer-mark" href="/ko/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70" loading="lazy"></a><p>LG webOS를 위한 독립 오픈 소스 프로젝트입니다. LG와 제휴 관계가 없습니다.</p><div><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">GitHub 소스 코드</a><a href="/ko/help/">도움말 및 복구</a><a href="/ko/articles/">가이드</a><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest">공개 버전 다운로드</a></div></footer></body></html>

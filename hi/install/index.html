@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>इंस्टॉल करें | Clean Your TV — LG webOS</title><meta name="description" content="कंप्यूटर या Android इंस्टॉलर से LG webOS पर Clean Your TV इंस्टॉल करें। Developer Mode, मौजूदा root, नियंत्रण और रिकवरी की ज़रूरतें पढ़ें।"><link rel="canonical" href="https://cytv.click/hi/install/"><link rel="alternate" hreflang="en" href="https://cytv.click/en/install/"><link rel="alternate" hreflang="de" href="https://cytv.click/de/install/"><link rel="alternate" hreflang="es" href="https://cytv.click/es/install/"><link rel="alternate" hreflang="pt-BR" href="https://cytv.click/pt-BR/install/"><link rel="alternate" hreflang="fr" href="https://cytv.click/fr/install/"><link rel="alternate" hreflang="it" href="https://cytv.click/it/install/"><link rel="alternate" hreflang="ko" href="https://cytv.click/ko/install/"><link rel="alternate" hreflang="hi" href="https://cytv.click/hi/install/"><link rel="alternate" hreflang="pl" href="https://cytv.click/pl/install/"><link rel="alternate" hreflang="ru" href="https://cytv.click/ru/install/"><link rel="alternate" hreflang="zh-Hans" href="https://cytv.click/zh-Hans/install/"><link rel="alternate" hreflang="zh-Hant" href="https://cytv.click/zh-Hant/install/"><link rel="alternate" hreflang="cs" href="https://cytv.click/cs/install/"><link rel="alternate" hreflang="x-default" href="https://cytv.click/en/install/"><link rel="icon" type="image/svg+xml" href="/assets/symbol-color.svg"><meta property="og:type" content="website"><meta property="og:title" content="इंस्टॉल करें | Clean Your TV — LG webOS"><meta property="og:description" content="कंप्यूटर या Android इंस्टॉलर से LG webOS पर Clean Your TV इंस्टॉल करें। Developer Mode, मौजूदा root, नियंत्रण और रिकवरी की ज़रूरतें पढ़ें।"><meta property="og:url" content="https://cytv.click/hi/install/"><meta property="og:image" content="https://cytv.click/assets/classic.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#202022"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cytv.click/#website","url":"https://cytv.click/","name":"Clean Your TV","inLanguage":["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"]},{"@type":"WebPage","@id":"https://cytv.click/hi/install/#webpage","url":"https://cytv.click/hi/install/","name":"इंस्टॉल करें | Clean Your TV — LG webOS","description":"कंप्यूटर या Android इंस्टॉलर से LG webOS पर Clean Your TV इंस्टॉल करें। Developer Mode, मौजूदा root, नियंत्रण और रिकवरी की ज़रूरतें पढ़ें।","inLanguage":"hi","isPartOf":{"@id":"https://cytv.click/#website"}}]}</script><script>(function(){const locales = ["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"];
+const base = "/";
+const root = false;
+
+      const languageKey = 'cytv-website-language';
+      function browserLocale(value) {
+        const tag = String(value).toLowerCase();
+        const exact = locales.find((code) => code.toLowerCase() === tag);
+        if (exact) return exact;
+        const parts = tag.split('-');
+        if (parts[0] === 'zh') {
+          if (parts.includes('hant')) return 'zh-Hant';
+          if (parts.includes('hans')) return 'zh-Hans';
+          return parts.some((part) => ['tw', 'hk', 'mo'].includes(part))
+            ? 'zh-Hant'
+            : 'zh-Hans';
+        }
+        return locales.find((code) => code.toLowerCase().split('-')[0] === parts[0]);
+      }
+      if (root) {
+        if (location.hash === '#root' || location.hash === '#no-root') {
+          location.replace(base + 'demo/' + location.search + location.hash);
+        } else {
+          let saved;
+          try { saved = localStorage.getItem(languageKey); } catch {}
+          const languages = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language];
+          const selected = locales.includes(saved)
+            ? saved
+            : languages.map(browserLocale).find(Boolean) || 'en';
+          location.replace(base + selected + '/' + location.search + location.hash);
+        }
+      }
+      document.addEventListener('click', (event) => {
+        const link = event.target instanceof Element
+          ? event.target.closest('.languages a[hreflang]')
+          : null;
+        const selected = link?.getAttribute('hreflang');
+        if (locales.includes(selected)) {
+          try { localStorage.setItem(languageKey, selected); } catch {}
+        }
+      });
+    })();</script><link rel="stylesheet" href="/_astro/404.DdzB90W-.css"><link rel="stylesheet" href="/_astro/_section_.BwCp2jHm.css"></head><body><header class="site-header"><div class="header-inner"><a class="skip skip-link" href="#content">सामग्री पर जाएँ</a><a class="brand" href="/hi/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70"></a><nav class="primary-nav" aria-label="Clean Your TV के बारे में जानें"><a href="/hi/">होम</a><a href="/hi/install/" aria-current="page">इंस्टॉल करें</a><a href="/hi/editions/">Root या No-root</a><a href="/hi/compatibility/">अनुकूलता</a><a href="/hi/themes/">थीम</a><a href="/hi/help/">मदद और रिकवरी</a><a href="/hi/articles/">गाइड</a></nav><details class="mobile-menu" name="site-navigation"><summary>मेन्यू</summary><nav aria-label="Clean Your TV के बारे में जानें"><a href="/hi/">होम</a><a href="/hi/install/" aria-current="page">इंस्टॉल करें</a><a href="/hi/editions/">Root या No-root</a><a href="/hi/compatibility/">अनुकूलता</a><a href="/hi/themes/">थीम</a><a href="/hi/help/">मदद और रिकवरी</a><a href="/hi/articles/">गाइड</a></nav></details><details class="languages" name="site-navigation"><summary>भाषा: <span>हिन्दी</span></summary><nav aria-label="भाषा"><a href="/en/install/" hreflang="en" lang="en">English</a><a href="/de/install/" hreflang="de" lang="de">Deutsch</a><a href="/es/install/" hreflang="es" lang="es">Español</a><a href="/pt-BR/install/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/install/" hreflang="fr" lang="fr">Français</a><a href="/it/install/" hreflang="it" lang="it">Italiano</a><a href="/ko/install/" hreflang="ko" lang="ko">한국어</a><a href="/hi/install/" hreflang="hi" lang="hi" aria-current="true">हिन्दी</a><a href="/pl/install/" hreflang="pl" lang="pl">Polski</a><a href="/ru/install/" hreflang="ru" lang="ru">Русский</a><a href="/zh-Hans/install/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-Hant/install/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/cs/install/" hreflang="cs" lang="cs">Čeština</a></nav></details></div></header><main id="content" tabindex="-1"><div class="article-shell"><aside class="article-nav"><a href="/hi/" class="back">Clean Your TV</a><nav aria-label="Clean Your TV के बारे में जानें"><a href="/hi/install/" aria-current="page">इंस्टॉल करें</a><a href="/hi/editions/">Root या No-root</a><a href="/hi/compatibility/">अनुकूलता</a><a href="/hi/themes/">थीम</a><a href="/hi/help/">मदद और रिकवरी</a></nav><a class="button secondary" href="/demo/">डेमो आज़माएँ</a></aside><article class="prose"><h1 id="clean-your-tv--उपयोगकर्ता-मार्गदर्शिका">Clean Your TV — उपयोगकर्ता मार्गदर्शिका</h1>
+<p>Clean Your TV आपके LG webOS के लिए निजी होम स्क्रीन है: इस मेनू में प्रायोजित पंक्तियों के बिना अपने ऐप अपनी पसंद के क्रम में रखें। कंप्यूटर या Android फ़ोन से इंस्टॉल करें; सेटअप के बाद कंप्यूटर बंद कर सकते हैं।</p>
+<h2 id="1-इंस्टॉलर-डाउनलोड-करें">1. इंस्टॉलर डाउनलोड करें</h2>
+<p>अपने उपकरण की तस्वीर दबाएँ। बटन नवीनतम प्रकाशित संस्करण डाउनलोड करते हैं। Mac के लिए Apple Silicon (M1 या नया) या Intel चुनें; Apple मेनू → About This Mac में देखें।</p>
+<p><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-windows-x64-desktop.zip"><img src="/assets/downloads/windows.svg" alt="डाउनलोड — Windows x64"></a>
+<a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-macos-arm64.zip"><img src="/assets/downloads/macos-arm64.svg" alt="डाउनलोड — macOS Apple Silicon"></a>
+<a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-macos-x64.zip"><img src="/assets/downloads/macos-x64.svg" alt="डाउनलोड — macOS Intel"></a>
+<a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-linux-x64.deb"><img src="/assets/downloads/linux.svg" alt="डाउनलोड — Linux x64"></a>
+<a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-android-arm64.apk"><img src="/assets/downloads/android.svg" alt="डाउनलोड — Android ARM64"></a></p>
+<p>अगर <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/README.md#install-with-homebrew-channel">Homebrew Channel</a> में दोनों इंस्टॉलर दिखें, तो <strong>CYTV Root Setup</strong> सिर्फ़ रूट किए गए टीवी पर चुनें। बिना रूट के Developer Mode में <strong>CYTV No-root Setup</strong> खोलें। कैटलॉग जोड़ने की पुष्टि करें और पहले CYTV Home, फिर CYTV Helper इंस्टॉल करें। हर इंस्टॉलेशन के बाद Setup पर वापस जाएँ। 2/2 दिखने पर Helper खोलें और LG पेयरिंग की अनुमति दें।</p>
+<p>अगर Setup पुराने Helper की स्थिति नहीं जाँच पा रहा है, तो सुनिश्चित करें कि वह बंद है और <strong>Check again</strong> चुनें।</p>
+<p>अगर <strong>CYTV Root Setup</strong> में इंस्टॉलेशन रुक जाए, तो ऐप दोबारा खोलें और <strong>स्थिति जाँचें</strong> चुनें। अगर <strong>मूल कार्य जारी रखें</strong> दिखे, तो इंस्टॉलेशन फिर से शुरू करने के बजाय यह विकल्प चुनें।</p>
+<p><a id="ससकरण-चन"></a></p>
+<p><a id="सथपन-स-पहल"></a></p>
+<h2 id="2-संस्करण-चुनें">2. संस्करण चुनें</h2>
+<p>TV चालू करें और उसे कंप्यूटर या फ़ोन वाले घरेलू नेटवर्क से जोड़ें। पूछे जाने पर CYTV को स्थानीय नेटवर्क की अनुमति दें।</p>
+<ul>
+<li><strong>No-root</strong> — अगर root पहुँच नहीं है। नीचे दिए चरणों से Developer Mode तैयार करें।</li>
+<li><strong>Root</strong> — अगर SSH से root पहुँच पहले से है। इंस्टॉलर TV को root नहीं करता। इस TV पर Developer Mode चालू न करें; SSH पहुँच और रिकवरी डेटा सुरक्षित रखें।</li>
+</ul>
+<p>Root चुनें। इंस्टॉलर अपने आप संगत पैकेज चुनेगा। यदि अपने आप अपडेट उपलब्ध नहीं हैं, तो पुष्टि करने से पहले सीमाएँ पढ़ें।</p>
+<p>अगर इंस्टॉलर <strong>No-root</strong> का विकल्प देता है, तो मौजूदा root SSH कनेक्शन से आगे बढ़ें। इस विकल्प के लिए Developer Mode की ज़रूरत नहीं है।</p>
+<p><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/INSTALL.md">इंस्टॉलेशन की पूरी जानकारी</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/COMPATIBILITY.md">संगतता</a></p>
+<h3 id="developer-mode-सेटअप-no-root">Developer Mode सेटअप (No-root)</h3>
+<p>Developer Mode से CYTV बिना root वाले TV पर ऐप इंस्टॉल कर सकता है।</p>
+<ol>
+<li>TV पर LG Apps खोलें, Developer Mode खोजें और इंस्टॉल करें।</li>
+<li>Developer Mode खोलें और अपने LG Developer खाते से साइन इन करें। ज़रूरत हो तो <a href="https://webostv.developer.lge.com">LG Developer</a> पर खाता बनाएँ।</li>
+<li>Dev Mode Status चालू करें। TV फिर से शुरू होगा। उसके बाद Developer Mode दोबारा खोलें।</li>
+<li>Key Server चालू करें और Developer Mode खुला रखें। वहाँ दिखा IP Address ही CYTV में डालने वाला TV का पता है।</li>
+<li>TV के Developer Mode में दिखे छह अक्षरों वाला Passphrase डालें। बड़े और छोटे अक्षर जैसे दिखें वैसे ही लिखें।</li>
+</ol>
+<p>LG खाते का पासवर्ड नहीं, TV पर दिखा कोड डालें। कोड न दिखे तो Key Server चालू करें।</p>
+<p>पेयरिंग अलग चरण है: TV पर अनुरोध आने पर रिमोट से CYTV को अनुमति दें। TV अनुरोध अस्वीकार करे तो उसी TV से दोबारा पेयर करने के लिए CYTV में पुष्टि करें।</p>
+<p>अगर टीवी के रिमोट कंट्रोल का कनेक्शन अस्वीकृत हो, तो टीवी चालू रखें और कंप्यूटर से TCP पोर्ट 3001 तक पहुँच जाँचें। फिर कंप्यूटर के इंस्टॉलर में <strong>फिर कोशिश करें</strong> चुनें।</p>
+<p>अगर पहली बार No-root सेटअप करते समय HDMI इनपुट पढ़ने में समस्या की चेतावनी दिखे, तो मिले हुए ऐप के साथ आगे बढ़ सकते हैं।</p>
+<p>Developer Mode चालू रखें: समय खत्म होने से पहले इसे खोलें और TV के इंटरनेट से जुड़े होने पर EXTEND दबाएँ। समय खत्म होने पर LG ये ऐप हटा सकता है।</p>
+<p><a id="सथपन-और-भष"></a></p>
+<h2 id="3-इंस्टॉलर-खोलें">3. इंस्टॉलर खोलें</h2>
+<ul>
+<li><strong>Windows x64:</strong> <code>cytv-windows-x64-desktop.zip</code> डाउनलोड करें, फ़ाइल एक्सप्लोरर में <strong>Extract All</strong> चुनें, फिर <code>cytv-desktop/cytv-desktop.exe</code> खोलें। <code>_internal</code> फ़ोल्डर उसके साथ रखें।</li>
+<li><strong>macOS 13 या नया:</strong> Apple Silicon के लिए <code>cytv-macos-arm64.zip</code>, Intel के लिए <code>cytv-macos-x64.zip</code> खोलें। <code>cytv.app</code> को Applications में रखें और खोलें। स्थानीय नेटवर्क की अनुमति दें। भरोसेमंद डाउनलोड रुकने पर Privacy &#x26; Security → Open Anyway चुनें; Gatekeeper बंद न करें।</li>
+<li><strong>Linux x64:</strong> Ubuntu 22.04+, Debian 12+ या Mint 21+ पर <code>cytv-linux-x64.deb</code> को ग्राफ़िकल पैकेज प्रबंधक से स्थापित करें और ऐप मेनू से Clean Your TV खोलें। लाइब्रेरी के लिए इंटरनेट लग सकता है। Linux ARM पैकेज नहीं है।</li>
+</ul>
+<p><strong>Android ARM64:</strong> Android 7+ और WebView/Chrome 108+ वाला 64-बिट ARM फ़ोन चाहिए। डाउनलोड किया APK खोलें और Android के पूछने पर इस स्रोत से इंस्टॉल करने की अनुमति दें। CYTV खोलें; ऊपर दाईं ओर भाषा चुनें। ऐप हटाए या डेटा मिटाए बिना अपडेट करें।</p>
+<p>डेस्कटॉप सहायक शुरू में सिस्टम की भाषा चुनता है और आपकी चुनी भाषा सहेजता है। टीवी पर <strong>सेटिंग्स → भाषा</strong> में भाषा चुनें या टीवी की भाषा अपनाने वाला स्वचालित विकल्प चुनें। इंस्टॉलर और टीवी की भाषा सेटिंग अलग हैं। कोड <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/LANGUAGES.md">भाषा सूची</a> में हैं।</p>
+<h2 id="4-tv-पर-इंस्टॉल-करें">4. TV पर इंस्टॉल करें</h2>
+<ol>
+<li>कंप्यूटर पर <strong>मेरा टीवी सेट अप करें</strong> चुनें और सूची में अपना टीवी चुनें। अगर वह न दिखे तो उसका IP पता भरें या <strong>विस्तृत खोज</strong> चुनें, अपने घर का नेटवर्क चुनें और <strong>इस नेटवर्क पर खोजें</strong> पर क्लिक करें। यह खोज चुने हुए नेटवर्क के दूसरे उपकरणों से भी संपर्क करती है। Android पर अपने नेटवर्क में टीवी खोजकर चुनें या उसका IP पता भरें।</li>
+<li><strong>No-root</strong> या <strong>Root</strong> चुनें और आगे बढ़ने से पहले चुने हुए TV को जाँचें। No-root के लिए Developer Mode सेट करने के निर्देशों का पालन करें। अगर टीवी पहले से तैयार है, तो ये निर्देश छोड़ सकते हैं।</li>
+<li>No-root के लिए Developer Mode का कोड भरें और TV पर अनुरोध स्वीकार करें। Root के लिए अपने मौजूदा SSH विवरण इस्तेमाल करें। नई SSH पहचान केवल भरोसेमंद नेटवर्क में अपने TV के लिए स्वीकार करें। सहेजी कुंजी बदली हो तो रुकें और कारण जाँचें।</li>
+<li>सहायक के निर्देश मानें। समाप्त होने तक TV चालू रखें, नेटवर्क न बदलें और CYTV बंद न करें। Android ऐप को जबरन बंद न करें।</li>
+</ol>
+<p>नतीजों की स्क्रीन पर तारे वाला लिंक GitHub पर प्रोजेक्ट खोलता है। आप लिंक खोले बिना भी इंस्टॉलर बंद कर सकते हैं।</p>
+<p><strong>रखरखाव → केवल जगह जाँचें</strong>. पेयर किया गया No-root टीवी चुनें (Developer Mode)। केवल अनुमान। कोई पैकेज नहीं भेजा जाएगा।</p>
+<p>Developer Mode से No-root इंस्टॉल करने के बाद अगर Home नहीं दिखता, तो कंप्यूटर पर संस्करण जाँचते समय <strong>फ़ुल स्क्रीन Home</strong> चुनें। Ribbon वीडियो को ढक देगा। पुराने मोड पर लौटने के लिए अगले संगत अपडेट के समय यह विकल्प बंद करें।</p>
+<p>Developer Mode से पहली बार No-root इंस्टॉल करते समय पूरे पैकेज के लिए जगह कम हो तो CYTV दो अनुमान दिखा सकता है। केवल तभी पुष्टि करें जब आप बंडल किए गए 4K वीडियो के बिना 1080p वीडियो और स्थिर चित्र चाहते हों। Enter से रद्द होता है। अगर इंस्टॉलेशन रुक जाए तो सेव किया गया कनेक्शन और रिकवरी डेटा रखें। सभी पैकेज की पुष्टि के बाद ही सेटअप पूरा हो सकता है। रुकावट के बाद अलग से अनइंस्टॉल करना पड़ सकता है। केवल इस इंस्टॉलेशन के सत्यापित पैकेज हटाए जा सकते हैं।</p>
+<p>अगर 1080p उपलब्ध नहीं है, तो स्टोरेज के अनुमान के नीचे कारण देखें। अगर जाँच में पहली बार इंस्टॉल करने की पुष्टि नहीं होती है, तो टीवी की फ़ाइलें न हटाएँ और डायग्नोस्टिक रिपोर्ट साझा करें।</p>
+<p>अगर कंप्यूटर पर आइकन धीरे डाउनलोड हो रहे हैं, तो आगे बढ़ने के लिए “बाकी आइकन छोड़ें” चुनें।</p>
+<p>डेस्कटॉप इंस्टॉलर में कनेक्शन जाँच सफल होने पर <strong>सेटअप जारी रखें</strong> चुनें। वही TV कनेक्शन और संस्करण बना रहेगा। विज़ार्ड पिछली स्थापना की स्थिति समझाता है; तकनीकी परिणाम विवरण में मिलते हैं। यदि किसी पिछली कार्रवाई को रिकवरी की आवश्यकता है, तो पहले सुझाई गई रिकवरी कार्रवाई करें। सेटअप स्थापित संस्करण जाँचता है और बदलाव से पहले पुष्टि माँगता है। सहेजे गए पुनः आरंभ अनुरोध फिर से जाँचे जाते हैं; विज़ार्ड तभी पुनः शुरू करने को कहता है जब मौजूदा सफ़ाई में इसकी आवश्यकता हो।</p>
+<p>अगर Root सेटअप मौजूदा Home इंटीग्रेशन बदलने का विकल्प दिखाए, तो LG Home बहाल करके आगे बढ़ने के लिए ही पुष्टि करें। मना करने पर मौजूदा Home चालू रहेगा।</p>
+<p>Root सेटअप में इंस्टॉलर ज़रूरत पड़ने पर अपने आप जाँचे हुए आंतरिक अस्थायी स्टोरेज का उपयोग करता है; USB ड्राइव की ज़रूरत नहीं है और स्टोरेज जाँच विफल होने पर रिकवरी डेटा बनाए रखें और डायग्नोस्टिक रिपोर्ट सेव करें।</p>
+<p><a id="अपरकशत-उममदवर-homebrew-स-root-सथपन"></a></p>
+<h3 id="अगर-टीवी-पर-cytv-installer-पहले-से-खुला-है">अगर टीवी पर CYTV Installer पहले से खुला है</h3>
+<p><strong>इंस्टॉल और सक्रिय करें</strong> चुनें और एक बार पुष्टि करें। इंस्टॉलर Root Home, Root Updater और System Updater को एक साथ इंस्टॉल करेगा। अगर आपातकालीन रोक नहीं लगी है, तो होम बटन दबाने पर Root Home खुलेगा। अगर इंस्टॉलर Root का सेटअप कंप्यूटर पर पूरा करने को कहे, तो कंप्यूटर पर आगे बढ़ें। अगर वह No-root का विकल्प दे, तो कंप्यूटर या Android डिवाइस पर इंस्टॉलर चलाएँ।</p>
+<p>No-root या Root Home के मानक संस्करण में Ribbon चुनने पर शुरुआत में आपका वॉलपेपर और कार्ड दिखाई देते हैं। फ़ुल-स्क्रीन ऐप या HDMI इनपुट पर तस्वीर के ऊपर कार्ड देखने के लिए Home दबाएँ। Back दबाने पर पट्टी छिप जाती है और वही स्क्रीन फिर दिखती है। पट्टी में किसी कार्ड की जगह बदलने के लिए उस पर OK तब तक दबाकर रखें जब तक तीर दिखाई न दें। OK छोड़ें और बाएँ या दाएँ तीर से कार्ड खिसकाएँ। बदलाव सहेजने के लिए OK या रद्द करने के लिए Back दबाएँ।</p>
+<p>इंस्टॉलेशन के बाद Root Home में <strong>अपना टीवी सेट करें</strong> खुलेगा। <strong>थीम</strong> में से कोई पहले से मौजूद थीम चुनें। विज्ञापन या सुझाव बदलने के लिए <strong>LG की सेटिंग बदलें</strong> खोलें, अपनी पसंद की सेटिंग पर निशान लगाएँ और <strong>चुनी हुई सेटिंग लागू करें</strong> चुनें। हर बदलाव का नतीजा देखें। सहेजी हुई मूल सेटिंग वापस लाने के लिए आइटम चुनकर <strong>चुनी हुई सेटिंग वापस लाएँ</strong> दबाएँ। होम स्क्रीन पर जाने के लिए <strong>Home खोलें</strong> चुनें। बाद में लौटने के लिए <strong>सेटिंग्स → उन्नत → अपना टीवी सेट करें</strong> खोलें।</p>
+<p>अगर इंस्टॉलर कोई समस्या दिखाए, तो स्क्रीन पर दिया निर्देश अपनाएँ। टीवी पर कॉपी रखने के लिए गड़बड़ी की जाँच की रिपोर्ट सहेजें। सहेजी रिपोर्ट को इंस्टॉलर या टाइल के रिकवरी मेनू में फिर से पढ़ सकते हैं या फ़ोन से उसका QR कोड स्कैन कर सकते हैं। सूची में पूरी हुई जाँच, मौजूदा चरण और विफलता दिखती है। QR कोड स्कैन करके JSON रिपोर्ट डाउनलोड करें या पहले से भरा GitHub ड्राफ़्ट खोलें। भेजने से पहले समस्या का संक्षिप्त विवरण दें।</p>
+<p>टीवी से हटाने के लिए Root Home में <strong>सेटिंग → उन्नत → Clean Your TV रिकवरी</strong> खोलें और पूरी तरह हटाने की पुष्टि करें। अगर पूरा रीस्टार्ट माँगा जाए, टीवी रीस्टार्ट करें, Clean Your TV फिर खोलें और उसी प्रक्रिया को जारी रखें। हटाने की पुष्टि के बाद परिणाम स्क्रीन से इंस्टॉलर की टाइल भी हटा सकते हैं।</p>
+<h3 id="home-chooser-वैकल्पिक-root">Home Chooser (वैकल्पिक, Root)</h3>
+<p>यदि टीवी इंस्टॉलर को Home Chooser चाहिए, तो Home इंस्टॉल करने से पहले Home Chooser इंस्टॉल करके खोलें। यदि Clean Your TV पहले से Home बटन नियंत्रित करता है, तो पहले Clean Your TV में LG Home बहाल करें। फिर Home Chooser में लॉन्चर चुनें।</p>
+<p>अगर Home Chooser इंस्टॉल है, तो <strong>CYTV Root Setup</strong> में Home बटन का नियंत्रण उसी के पास रहता है। इंस्टॉल करने से पहले Home Chooser में LG Home चुनें और Setup में वापस आएँ। सेटअप के बाद Home Chooser में Clean Your TV Home चुनें। अन्यथा <strong>Clean Your TV</strong> इसे संभालता है।</p>
+<p><strong>कंप्यूटर या Android</strong></p>
+<p>अगर <a href="https://github.com/webosbrew/home-chooser">Home Chooser</a> Homebrew Channel से इंस्टॉल है, तो Root सेटअप एक अतिरिक्त चरण दिखाता है: <strong>Home बटन कैसे काम करे?</strong> Home Chooser के बिना यह चरण नहीं दिखता।</p>
+<ul>
+<li><strong>CYTV से Home बदलें</strong> (डिफ़ॉल्ट): Clean Your TV <strong>Home बदलें</strong> से Home बटन संभालता है।</li>
+<li><strong>Home Chooser से Home बदलें</strong>: Home बटन Home Chooser संभालता है और <strong>Home बदलें</strong> बंद रहता है।</li>
+</ul>
+<p>Home Chooser इंस्टॉल करने के बाद उसे एक बार खोलें। इंस्टॉलेशन से पहले Home Chooser में <strong>LG Home</strong> चुना होना चाहिए; वरना सेटअप तब तक रुका रहता है जब तक आप उसे नहीं चुनते। इंस्टॉलेशन के बाद Home Chooser खोलें और <strong>Clean Your TV Home</strong> चुनें।</p>
+<p>कंप्यूटर पर इंस्टॉलर आपके चयन की अपने आप पुष्टि करता है। Home बटन की जाँच किए बिना सेटअप पूरा करने के लिए <strong>बाद में</strong> चुनें। इस मोड में सेटिंग्स में Home बटन का नियंत्रण स्विच छिपा रहता है।</p>
+<p><strong>Clean Your TV हटाने से पहले Home Chooser में LG Home चुनें।</strong></p>
+<h2 id="5-रिमोट-जाँचें">5. रिमोट जाँचें</h2>
+<ol>
+<li>TV पर कोई दूसरा ऐप खोलें और <strong>Home</strong> को एक बार थोड़ी देर दबाएँ। Clean Your TV खुलना चाहिए। सहायक में वही परिणाम बताएँ जो देखा; जाँच नहीं की तो उसे छोड़ दें।</li>
+<li>दिशा बटन, OK, वापस, आवाज़ का स्तर और ध्वनि जाँचें।</li>
+</ol>
+<p><a id="उपयग-और-पनरपरपत"></a></p>
+<h2 id="6-उपयोग-और-पुनर्प्राप्ति">6. उपयोग और पुनर्प्राप्ति</h2>
+<p>अगर No-root की रिकवरी के बाद अपडेट और रोलबैक सेट करना बाकी है, तो कंप्यूटर पर <code>cytv enable-system-updates</code> चलाएँ। पहले वाला सहेजा गया रूट SSH कनेक्शन चुनें और पुष्टि करें। Home को दोबारा इंस्टॉल न करें।</p>
+<p>निजी वॉलपेपर हटाने की पुष्टि करने पर उसकी फ़ाइल टीवी की वॉलपेपर लाइब्रेरी से भी हट जाती है।</p>
+<p>पुनर्प्राप्ति के समय होम बटन का गंतव्य, पैकेज की जाँची गई स्थिति और अधूरा चरण अलग-अलग देखें। यदि कोई जाँच बाकी है, तो सहेजा गया कनेक्शन बनाए रखें और दिखाया गया अगला चरण अपनाएँ। निदान रिपोर्ट में भी यही जानकारी मिलती है।</p>
+<p>Home ग्रिड में पंक्तियों के बीच जाने के लिए Magic Remote का पहिया घुमाएँ। स्क्रॉल रुकने पर किसी दिखाई दे रही टाइल पर पॉइंटर रखें, ताकि अगली बार पहिया घुमाने पर उसी पंक्ति से शुरुआत हो; केवल पॉइंटर रखने से ग्रिड स्क्रॉल नहीं होता। Ribbon में पहिया पट्टी के साथ चयन आगे या पीछे ले जाता है।</p>
+<p>यदि टीवी यह पहचान नहीं सके कि Root का कौन सा अनुरोध पूरा हुआ, तो इंस्टॉलर बंद करें। यदि पिछली स्थापना अधूरी है, तो सहेजे गए टीवी कनेक्शन के लिए पुनर्प्राप्ति विकल्प खोलें।</p>
+<p>सहेजे गए कनेक्शन से <code>cytv status --read-only</code> चलाएँ। पूछे जाने पर SSH पासवर्ड दर्ज करें। प्रोफ़ाइल और रिकवरी रिकॉर्ड नहीं बदलते। अगर LG Home के साथ पूरा करने का विकल्प दिखे तो Home का नियंत्रण बंद रखने के लिए उसे चुनें। वरना रिकॉर्ड सुरक्षित रखें और इंस्टॉल दोबारा न करें।</p>
+<p>मौजूदा Root का स्टार्टअप रनटाइम माइग्रेट करने के लिए <strong>Change Home</strong> बंद करें और सहेजे गए Root SSH कनेक्शन से <code>cytv migrate-root-startup --edition root</code> चलाएँ। ऐप और सेटिंग्स सुरक्षित रहती हैं। यदि पिछले अनइंस्टॉल ने इंस्टॉलेशन बदल दिया है, तो माइग्रेशन रुक जाएगा। पूरा होने पर Change Home चालू करें और Home सेटिंग्स में स्टार्टअप स्रोत चुनें।</p>
+<p>HDMI इनपुट पिन करने के लिए उसे <strong>+ / ऐप जोड़ें</strong> में चुनें। इनपुट पर जाने के लिए OK दबाएँ। उसकी टाइल खिसकाने या छिपाने के लिए OK दबाकर रखें।</p>
+<p><strong>+ / ऐप जोड़ें</strong> की सूची में किसी पंक्ति पर ← दबाएँ। ← या → से <strong>सभी</strong>, <strong>छिपे हुए</strong> या <strong>HDMI इनपुट</strong> चुनें और ↓ दबाकर सूची में लौटें। कई टाइलें जोड़ने के लिए किसी पंक्ति पर → दबाएँ, <strong>एक से अधिक चुनें</strong> चुनें और OK से आइटम चिह्नित करें। फ़िल्टर बदलने पर चयन बना रहता है। → दबाकर <strong>जोड़ें (N)</strong> की पुष्टि करें या रद्द करने के लिए वापस दबाएँ।</p>
+<p>Root संस्करण में, टीवी किसी जुड़े स्रोत से चित्र न मिलने की सूचना दे तो इनपुट पर <strong>कोई सिग्नल नहीं</strong> दिखता है। OK दबाकर उस इनपुट पर फिर भी जा सकते हैं।</p>
+<p>दिशा बटन से चुनें, OK से खोलें; क्रम बदलने के लिए OK दबाए रखें। वापस का छोटा दबाव ऐप का नेविगेशन और बाहर निकलने की पुष्टि बनाए रखता है। Home नियंत्रण चालू हो तो छोटा Home लॉन्चर खोलता है।</p>
+<p>बटन थोड़ी देर दबाकर संपादित करने के लिए <strong>Home सेटिंग → टाइलें और ग्रिड → टाइलें संपादित करें</strong> खोलें। टाइल चुनने के लिए OK दबाएँ, दिशा बटन से उसे खिसकाएँ और नई जगह रखने के लिए फिर OK दबाएँ। वापस बटन से खिसकाना रद्द करें या संपादन से बाहर निकलें।</p>
+<p>अगर रिमोट कुछ समय के लिए डिस्कनेक्ट हो जाए, तो Home नियंत्रण चालू रहने दें। टीवी के रिमोट को दोबारा पहचानते ही Home नियंत्रण फिर से काम करने लगेगा।</p>
+<p><strong>दो सेकंड में Home तीन बार दबाएँ</strong>, हर बार बटन छोड़ें। इससे पसंद मिटाए बिना LG Home लौटता है और नियंत्रण रुकता है।</p>
+<p>No-root: Home नियंत्रण फिर शुरू करने के लिए Home Helper खोलें, Helper शुरू करें चुनें और पुष्टि करें। चुनी हुई Home स्क्रीन बनी रहती है। Root: फिर शुरू करने के लिए Home सेटिंग्स में <strong>Home बदलें</strong> चालू करें। <strong>LG Home एक बार खोलें</strong> से Home का गंतव्य बदले बिना LG Home एक बार खुलता है। LG Home को स्थायी गंतव्य बनाने के लिए <strong>Home बदलें</strong> बंद करें। दोनों नियंत्रक एक साथ न चलाएँ। समस्या दोबारा हो तो LG Home चालू रहने दें। अगर टीवी पर <strong>LG Home बहाल करें</strong> दिखे, तो इसे चुनने से LG Home डिफ़ॉल्ट स्क्रीन बन जाती है।</p>
+<p>अगर Home Helper रुका हुआ है, तो Home स्क्रीन या स्क्रीनसेवर की सेटिंग में भी <strong>Helper शुरू करें</strong> चुन सकते हैं। पैनल जाँचता है कि Helper चल रहा है या नहीं। Home बटन के नियंत्रण की स्थिति अभी उपलब्ध नहीं भी हो सकती है।</p>
+<p>जिन टीवी पर LG Home एक पैनल के रूप में खुलता है, उन पर Root में <strong>Change Home</strong> चालू या बंद करने से टीवी का इंटरफ़ेस थोड़ी देर के लिए फिर शुरू हो सकता है। रीस्टार्ट या खराबी के बाद नियंत्रण फिर शुरू करने के लिए Clean Your TV खोलें और <strong>Change Home</strong> दोबारा चालू करें। LG Home उपलब्ध रहता है।</p>
+<p>Home को पिछले संस्करण पर लौटाने के बाद जगह खाली करने के लिए <strong>सेटिंग्स → थीम</strong> खोलें। अनुपलब्ध डाउनलोड की गई थीम के पास <strong>हटाएँ</strong> चुनें और पुष्टि करें।</p>
+<h2 id="सहायता-चाहिए">सहायता चाहिए?</h2>
+<p>कंप्यूटर पर इंस्टॉलर में <strong>Ctrl+F</strong> (Mac पर <strong>⌘F</strong>) दबाएँ और काम के विवरण में खोजने के लिए कोई शब्द या त्रुटि कोड लिखें। अगले नतीजे के लिए Enter और पिछले नतीजे के लिए Shift+Enter दबाएँ। Esc से खोज साफ़ होती है।</p>
+<p>अगर No-root हटाते समय Developer Mode का पहला साइन-इन रुक गया हो, तो उसी कंप्यूटर पर उसी सहेजे गए टीवी के लिए रिकवरी के विकल्प खोलें। पूछे जाने पर Key Server चालू करें और टीवी पर दिख रहा कोड डालें। <code>ssh-key-file</code> दिखे तो जाँचें कि कंप्यूटर पर मूल कुंजी फ़ाइल पढ़ी जा सकती है। प्रोफ़ाइल सुरक्षित रखें।</p>
+<p>अगर Ribbon की चेतावनी के साथ No-root का इंस्टॉलेशन रुक जाए, तो मौजूदा सेटअप बनाए रखें या ऐसा इंस्टॉलर इस्तेमाल करें जिसमें Home का नया संस्करण हो। वही संस्करण दोबारा इंस्टॉल करने के लिए पहले CYTV को पूरी तरह अनइंस्टॉल करें। इससे आपकी CYTV की सेटिंग और पेयरिंग मिट जाएँगी।</p>
+<p>अगर <code>ssh-identity-changed</code> दिखे, रुकें और टीवी की SSH कुंजी सत्यापित करें। <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#ssh-identity-changed">SSH कुंजी बदलने के बाद रिकवरी</a></p>
+<p>अपने No-root टीवी को फ़ैक्टरी रीसेट करने के बाद कुंजी बदलने पर <strong>फ़ैक्टरी रीसेट के बाद फिर से कनेक्ट करें</strong> चुनें। अपने विश्वसनीय घरेलू नेटवर्क पर निर्देशों का पालन करें। पुरानी प्रोफ़ाइल और हटाने का रिकॉर्ड सुरक्षित रहता है।</p>
+<p>अगर कंप्यूटर पर इंस्टॉलेशन अधूरा है, तो नतीजे वाली स्क्रीन पर <strong>पुनर्प्राप्ति विकल्प जाँचें</strong> चुनें और <strong>पुनर्प्राप्ति विकल्प जाँचें?</strong> दिखने पर <strong>जारी रखें</strong> चुनें। इंस्टॉलर उसी सहेजे हुए टीवी कनेक्शन का इस्तेमाल करेगा। अगर No-root में पैकेज का नतीजा पता नहीं चला है और <strong>टीवी की स्थिति जाँचें</strong> का विकल्प दिखता है, तो पहले उसे चुनें। सुझाए गए बदलाव की अलग से पुष्टि करें। अगर इंस्टॉलेशन रुका रहे, तो सहेजा कनेक्शन और रिकवरी डेटा सुरक्षित रखें।</p>
+<p>अगर No-root इंस्टॉलर बताए कि टीवी स्टैंडबाय में है, तो रिमोट से टीवी चालू करें और होम स्क्रीन आने तक इंतज़ार करें। <strong>पुनर्प्राप्ति विकल्प जाँचें</strong> चुनें और <strong>No-root कॉन्फ़िगरेशन पूरा करें?</strong> दिखे तो पुष्टि करें। पहले से इंस्टॉल किए गए पैकेज इस्तेमाल होंगे।</p>
+<p>अगर No-root में <strong>स्टोरेज की दोबारा जाँच करें</strong> दिखे, तो उसी टीवी पर केवल-पढ़ने वाली जाँच दोहराने के लिए इसे चुनें। जाँच सफल होने पर इंस्टॉलेशन की अलग से पुष्टि करें। कोई अधूरी कार्रवाई मिलने पर <strong>पुनर्प्राप्ति विकल्प जाँचें</strong> चुनें।</p>
+<p>कंप्यूटर या Android पर No-root के Home बटन की जाँच में सामान्य Home दबाना या अपनी समस्या चुनें: लाइव टीवी से Home, ऐप से निकलते समय Back, स्टैंडबाय के बाद पहली बार Home या फ़ुल-स्क्रीन Home पर आवाज़। शुरुआती स्क्रीन तैयार करें और संकेत मिलने पर निर्देश के अनुसार रिमोट इस्तेमाल करें। आपने जो देखा और सुना उसे चुनें और रिपोर्ट सहेजें।</p>
+<p>अगर डेस्कटॉप इंस्टॉलर पैकेज सत्यापित कर देता है लेकिन Home बटन से Clean Your TV नहीं खुलता, तो नतीजों वाली स्क्रीन पर No-root के लिए <strong>Home बटन की जाँच</strong> या Root के लिए <strong>टीवी की स्थिति जाँचें</strong> चुनें। No-root में पहले से दर्ज नतीजा दिखता है। उसकी प्रति रखने के लिए <strong>निदान रिपोर्ट सहेजें</strong> चुनें।</p>
+<p>कंप्यूटर पर रिपोर्ट की कॉपी रखने के लिए नतीजे वाली स्क्रीन पर <strong>निदान रिपोर्ट सहेजें…</strong> चुनें। मदद चाहिए तो <strong>समस्या की रिपोर्ट करें</strong> चुनकर मसौदा देखें, फिर <strong>मसौदा कॉपी करें</strong> और <strong>समस्या रिपोर्ट फ़ॉर्म खोलें</strong> चुनें। <strong>What is visible now?</strong> में मसौदे का पाठ चिपकाएँ। अगर आपने JSON फ़ाइल सहेजी है, तो उसे <strong>Saved diagnostic report</strong> में संलग्न करें।</p>
+<p>सहायता माँगते समय परिणाम की स्क्रीन पर दिख रही कार्रवाई, चरण और आखिरी सफल जाँच बताएँ। अगर सेटअप रुकने के बाद आपने Doctor चलाया है, तो स्क्रीन पर उसी जाँच का परिणाम दिखाई देगा। सेटअप की पिछली त्रुटि रिपोर्ट के मसौदे में अलग से दी जाती है।</p>
+<p><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/FEEDBACK.md">समस्या बताएँ</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md">विस्तृत रिकवरी — अंग्रेज़ी</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/MAINTENANCE.md">अपडेट या हटाना — अंग्रेज़ी</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/LANGUAGES.md">अन्य भाषाएँ</a></p>
+<h3 id="सरल-हटाना">सरल हटाना</h3>
+<p>उसी सहेजे TV कनेक्शन से रखरखाव में <strong>Clean Your TV हटाएँ</strong> चुनें। एक बार पुष्टि करें। मौजूद ज्ञात परियोजना ऐप और फ़ाइलें हटेंगी; अनुपस्थित चीज़ें छोड़ दी जाएँगी, आंशिक स्थापना के बाद भी।</p>
+<p>अगर Root सेटअप में पहले की No-root हटाने की प्रक्रिया की रिकवरी दिखे और Developer Mode का SSH कनेक्शन उपलब्ध न हो, तो सहेजे गए Root कनेक्शन के साथ <strong>Clean Your TV हटाएं</strong> चुनें और पूरी तरह हटाने की पुष्टि करें। हटाने की पुष्टि हो जाने पर Root सेटअप अलग से शुरू करें।</p>
+<p>कहने पर TV को बिजली से अलग करें, फिर जोड़ें, नेटवर्क वापस आने दें। स्टैंडबाय या Quick Start पूरा पुनः आरंभ नहीं है; CYTV TV को अपने आप पुनः शुरू नहीं करता। अगर सफाई के लिए Root पहुँच चाहिए, तो उसी TV के लिए अपना मौजूदा Root कनेक्शन उपयोग करें। पहले से Root पहुँच न होने पर सफाई अधूरी रहेगी। TV व्यस्त हो तो रुककर फिर कोशिश करें। अंतिम सफाई सत्यापित होने पर ही सफलता दिखती है। कुंजियाँ और मूल रिपोर्ट रखें। ऊपर के आपात नियंत्रण और साझा करने की सहमति लागू हैं।</p>
+<p>अगर डेस्कटॉप इंस्टॉलर TV का इंतज़ार कर रहा है, तो विकल्प दिखने पर <strong>हटाना जारी रखें</strong> चुनें। इंतज़ार रोकने के लिए <strong>रद्द करें</strong> या मैन्युअल जाँच के लिए <strong>फिर कोशिश करें</strong> चुनें।</p>
+<p>हटाने की स्क्रीन पर <strong>LG Home पर लौटें</strong> दिखे तो उसे चुनें। इंस्टॉलर बहाली की पुष्टि कर दे, तब <strong>हटाना जारी रखें</strong> चुनें। रखरखाव मेनू से सीधे LG Home पर लौटने पर ऐप्स इंस्टॉल रहते हैं।</p>
+<p>अगर इंस्टॉलर हटाने, अंतिम सफाई, टीवी नियंत्रण या पैकेज कार्रवाई के नतीजे की पुष्टि न कर पाए, या बताए कि प्रोजेक्ट के पथ बदल गए हैं, तो मूल सहेजे गए कनेक्शन से <strong>पुनर्प्राप्ति विकल्प जाँचें</strong> चुनें। इंस्टॉलर आगे बढ़ने का विकल्प दे तो अलग से पुष्टि करें। अगर No-root इंस्टॉलेशन की रिकवरी में <strong>टीवी की स्थिति जाँचें</strong> का विकल्प मिले, तो उसे चुनें और रिकवरी डेटा रखें।</p>
+<p>यदि इंस्टॉलर अनुरोधित पूर्ण पुनरारंभ की पुष्टि नहीं कर सकता, तो निदान रिपोर्ट सहेजें और संलग्न करें। सहेजा हुआ कनेक्शन और पुनर्प्राप्ति डेटा रखें। बिजली बार-बार बंद न करें और अधूरे कार्य को मैन्युअल रूप से साफ़ न करें।</p>
+<p>डेस्कटॉप इंस्टॉलर में <strong>Clean Your TV हटाना सत्यापित है।</strong> दिखने पर, समाप्त करने के लिए <strong>बंद करें</strong> चुनें या उसी टीवी पर उसी संस्करण और कनेक्शन से नया इंस्टॉलेशन शुरू करने के लिए <strong>मेरा टीवी सेट अप करें</strong> चुनें।</p>
+<p><strong>Root फिर स्थापित करें:</strong> सहेजे गए कनेक्शन से <strong>मेरा टीवी सेट अप करें → Root</strong> चुनें और <strong>Root फिर स्थापित करें?</strong> की पुष्टि करें। इंस्टॉलर LG Home बहाल करके Clean Your TV, उसके अपडेटर, Home Helper और सहेजी गई प्राथमिकताएँ पूरी तरह हटाता है। हटाना सत्यापित होने पर इसी इंस्टॉलर के पैकेज और Root रनटाइम स्थापित और सक्रिय होते हैं। TV के दूसरे ऐप और मौजूदा root/SSH पहुँच सुरक्षित रहते हैं।</p>
+<p>अगर हटाने के दौरान SSH कनेक्शन टूट जाए, तो कंप्यूटर पर इंस्टॉलर खुला रखें। वह उसी टीवी से फिर से जुड़ने की कोशिश करेगा और जाँचेगा कि अभी क्या हटाना बाकी है। पुराना संस्करण पूरी तरह हटने की पुष्टि होने पर इंस्टॉलेशन अपने आप आगे बढ़ेगा।</p>
+<p>अगर इंस्टॉलर अब भी हटाने की पुष्टि नहीं कर पाता है, तो रुकें। सहेजा गया कनेक्शन और रिकवरी डेटा सुरक्षित रखें। हटाना जारी रखने की पुष्टि करने से पहले अगला चरण देखने के लिए <strong>पुनर्प्राप्ति विकल्प जाँचें</strong> चुनें। उसी इंस्टॉलर में <strong>Root की पुनः स्थापना जारी रखें</strong> चुनने से हटाने की प्रक्रिया तुरंत फिर से शुरू हो सकती है। हटाने की पुष्टि होने पर <strong>Root की स्थापना जारी रखें</strong> चुनें। केवल <strong>Clean Your TV हटाएं</strong> चुनने से नई स्थापना शुरू नहीं होती। दोबारा इंस्टॉल करते समय Home बटन का आपका मौजूदा विकल्प पहले से चुना रहता है।</p>
+<p>अगर इंस्टॉलर पहले LG Home बहाल करने को कहे, तो उसी Root कनेक्शन से <strong>रखरखाव → LG Home पर लौटें</strong> चुनें। पुष्टि मिलने के बाद सेटअप फिर से शुरू करें।</p>
+<p>अगर सफ़ाई के दौरान विज़ार्ड टीवी को पूरी तरह रीस्टार्ट करने को कहे, तो टीवी का प्लग निकालें, दोबारा लगाएँ और टीवी चालू करें। टीवी चालू हो जाने पर <strong>मैंने टीवी रीस्टार्ट कर लिया है — जाँचें और जारी रखें</strong> चुनें।</p>
+<h3 id="lg-सेटिंग-बदलें-और-root-रिकवरी-पूरी-करें">LG सेटिंग बदलें और Root रिकवरी पूरी करें</h3>
+<p>डेस्कटॉप इंस्टॉलर में टीवी के सहेजे गए कनेक्शन का इस्तेमाल करके <strong>रखरखाव → उन्नत विकल्प → LG सेटिंग बदलें (Debloat)</strong> खोलें। जिन सेटिंग को बदलना है उन्हें चुनें, <strong>चुनी गई सेटिंग लागू करें</strong> दबाएँ और नतीजे देखें। अगर कोई पिछली कार्रवाई लंबित है, तो पहले उसके मूल सहेजे गए कनेक्शन से <strong>पुनर्प्राप्ति विकल्प जाँचें</strong> चुनें।</p>
+<ul>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#continue-interrupted-root-setup-on-lg-c3">LG C3 पर बीच में रुका Root सेटअप जारी रखें</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#interrupted-standalone-root-update">बीच में रुका Root अपडेट</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#standalone-root-updater-rollback-readiness">Root Updater</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#root-system-rollback-readiness-candidate">Root System Updater</a></li>
+</ul>
+<!-- Legacy anchors retained for existing links. Detailed references: -->
+<p><a id="root-क-लए-वकलपक-python"></a>
+<a id="हरडवयर-जच-क-समए"></a>
+<a id="120-म-lg-फरमवयर-अवरध"></a>
+<a id="130-म-नय-कपयटर-पर-नरदशत-पनरपरपत"></a>
+<a id="130-म-नय--12"></a>
+<a id="अपरकशत-उममदवर-hdmi-धवन-बहल-root"></a>
+<a id="थीम-154"></a>
+<a id="सटग-शरणय-अपरकशत-उममदवर"></a>
+<a id="स्वचालित-ग्राफ़िक्स-रिज़ॉल्यूशन-कैंडिडेट"></a>
+<a id="अपडट-और-हटन"></a>
+<a id="सहयत-और-वसतत-नरदश"></a>
+<a id="थम"></a>
+<a id="सटग-शरणय-154"></a>
+<a id="सवचलत-गरफकस-रजलयशन-160"></a>
+<a id="भडरण-सथन"></a></p>
+<p>विस्तृत अंग्रेज़ी संदर्भ: <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/COMPATIBILITY.md">आवश्यकताएँ</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/CONTROLS.md">रिमोट</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/THEMES.md">थीम</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/UPDATES.md">अपडेट</a>।</p>
+<!-- Additional upstream anchors retained for existing links. -->
+<p><a id="संस्करण-चुनें"></a>
+<a id="स्थापना-से-पहले"></a>
+<a id="स्थापना-और-भाषा"></a>
+<a id="उपयोग-और-पुनर्प्राप्ति"></a>
+<a id="अपडेट-और-हटाना"></a>
+<a id="सहायता-और-विस्तृत-निर्देश"></a>
+<a id="थीम"></a>
+<a id="सेटिंग-श्रेणियाँ-154"></a>
+<a id="स्वचालित-ग्राफ़िक्स-रिज़ॉल्यूशन-160"></a>
+<a id="भंडारण-स्थान"></a></p>
+<p><a id="unreleased-उममदवर-टव-क-परन-nodejs"></a>
+<a id="टव-क-परन-nodejs-v1120-म-परकशत"></a>
+<a id="सरल-हटन-v1110"></a></p>
+<h2 id="सेटिंग-का-उपयोग">सेटिंग का उपयोग</h2>
+<p>अगर कोई सेटिंग सेव नहीं है, तो स्क्रीनसेवर डिफ़ॉल्ट रूप से चालू रहता है। इसे बंद करने के लिए <strong>Home की सेटिंग → स्क्रीनसेवर</strong> खोलें।</p>
+<p><strong>सेटिंग → टाइलें और ग्रिड</strong> में <strong>ज़्यादा इस्तेमाल होने वाले ऐप पहले</strong> चालू करें। डॉक का क्रम पहले जैसा रहता है। मैन्युअल क्रम में टाइल खिसकाने या छिपाने के लिए OK दबाकर रखें। मैन्युअल क्रम पर लौटने के लिए विकल्प बंद करें। यह विकल्प cytv इंस्टॉलर की सेटिंग के अंत में भी मिलता है।</p>
+<p>↑ ↓ से श्रेणी चुनें और → या OK से उसमें जाएँ। ← श्रेणियों पर लौटाता है; वापस बटन पहले श्रेणियों पर लौटाता है, फिर सेटिंग बंद करता है। किसी अनुभाग में लौटने पर अंतिम उपलब्ध नियंत्रण पर फ़ोकस आता है। कॉलम में तीर तीन-कॉलम ग्रिड के अनुसार चलते हैं। भाषा में चुनी गई भाषा पर फ़ोकस आता है।</p>
+<p><strong>थीम</strong> में दायाँ तीर दबाकर इंस्टॉल की गई थीम के कार्ड पर जाएँ। कार्ड पर OK दबाने से थीम लागू होती है। कंप्यूटर से थीम लेने या उसकी आईडी डालने के लिए <strong>थीम जोड़ें</strong> चुनें।</p>
+<p><strong>थीम गैलरी</strong> में दो संस्करणों के बीच तीर का मतलब है कि अपडेट उपलब्ध है। Minimal हटाने से पहले उसका संस्करण और स्रोत जाँचें। <strong>मूल</strong> थीम @invrnt की है और <strong>फ़ोर्क</strong> @razdva122 का है।</p>
+<p><strong>सेटिंग → होम बटन → समय का प्रारूप</strong> में <strong>अपने आप (TV की क्षेत्रीय सेटिंग)</strong>, <strong>12 घंटे</strong> या <strong>24 घंटे</strong> चुनें।</p>
+<p>No-root में यह विकल्प खोलें <strong>सेटिंग → होम बटन → टीवी के जागने पर HDMI या लाइव टीवी पर बने रहें</strong>।</p>
+<p>अगर स्टैंडबाय से जागने पर टीवी पहले से गेम कंसोल, लाइव टीवी या कोई अन्य इनपुट दिखा रहा हो, तो वही स्क्रीन खुली रहती है। Home बटन सामान्य तरीके से काम करता है। यह सेटिंग डिफ़ॉल्ट रूप से बंद रहती है।</p>
+<p>यदि No-root Home की स्थिति नहीं पढ़ पाता, फिर प्रयास करें चुनें। अनुपलब्ध नियंत्रण का अर्थ यह नहीं है कि Home नियंत्रण बंद है। वॉलपेपर में फ़ोन या CYTV से चित्र अपलोड करें; वॉलपेपर उपलब्ध होने पर गुणवत्ता और धुंधलापन सेटिंग दिखती हैं। निजी वॉलपेपर हटाने के लिए पुष्टि चाहिए; रद्द करने पर वह बना रहता है।</p>
+<h2 id="मौसम">मौसम</h2>
+<p>सेटिंग्स में वॉलपेपर के नीचे मौसम खोलें। मौसम चालू करें और शहर में सही क्षेत्र तथा देश चुनकर खोजें, या इंटरनेट कनेक्शन के आधार पर अनुमानित शहर के लिए स्वचालित चुनें। VPN से परिणाम बदल सकता है; शहर न मिले या गलत हो तो मैन्युअल खोज करें। मिला या चुना गया शहर सेटिंग्स में दिखता है। °C / m/s या °F / mph और उपलब्ध प्रारूप चुनें: संक्षिप्त, अभी, विस्तृत या चार दिन। पूर्वावलोकन थीम के अनुसार दिखता है; उदाहरण का मतलब नमूना डेटा है। Liquid Glass केवल संक्षिप्त प्रारूप दिखाता है। Ribbon और Atmosphere में मौसम उपलब्ध नहीं है। मौसम बंद करने पर अनुरोध रुक जाते हैं और शहर, इकाइयों तथा प्रारूप के विकल्प छिप जाते हैं; स्रोत चुनने का विकल्प उपलब्ध रहता है। कनेक्शन टूटने पर हाल का डेटा कुछ समय तक रह सकता है; पुराना होने पर अपडेट तक मौसम छिप जाता है।</p>
+<p>पूर्वानुमान का स्रोत चुनें: Auto, MET Norway या Open-Meteo। Auto पहले MET Norway आज़माता है, विफल होने पर एक बार Open-Meteo आज़माता है, फिर अंतिम सफल स्रोत और उसके कैश का उपयोग करता है। मैन्युअल चयन में स्रोत अपने आप नहीं बदलता। नई सेटिंग्स में Auto होता है; स्रोत के बिना सहेजी गई पुरानी सेटिंग्स Open-Meteo बनाए रखती हैं। वास्तविक स्रोत सेटिंग्स में दिखता है। उपलब्धता नेटवर्क पर निर्भर है। MET कम से कम तीन घंटे के अंतराल पर अपडेट होता है; कैश छह घंटे बाद समाप्त होता है। अनुपलब्ध फ़ील्ड छिप जाते हैं: MET महसूस होने वाला तापमान या वर्षा की संभावना नहीं देता। दैनिक सीमाएँ पूर्वानुमान के समय बिंदुओं का सार हैं, मापे गए चरम मान नहीं।</p>
+<p>पूर्वानुमान के निर्देशांक api.met.no या api.open-meteo.com को और शहर की खोज geocoding-api.open-meteo.com को भेजी जाती है। वैकल्पिक स्वचालित स्थान खोज सार्वजनिक IP को get.geojs.io पर भेजती है। कनेक्शन HTTPS का उपयोग करते हैं; API कुंजी की ज़रूरत नहीं है। स्थान, स्रोत और कैश टीवी पर रहते हैं। डेटा स्रोत में शर्तें और श्रेय मिलते हैं, जिनमें नॉर्वेजियन मौसम विज्ञान संस्थान (MET Norway, CC BY 4.0) शामिल है।</p>
+<p>मौसम शीर्षक में डेटा स्रोत बटन से सेवाओं और लाइसेंस की जानकारी खुलती है।</p>
+<h2 id="iphone-से-वॉलपेपर-भेजें">iPhone से वॉलपेपर भेजें</h2>
+<p>सेटिंग्स → वॉलपेपर → अपना वॉलपेपर अपलोड करें → फ़ोन से अपलोड खोलकर कोड स्कैन करें। JPG, PNG या HEIC/HEIF चुनें, क्रॉप करें, गुणवत्ता सीमा स्वीकार करके भेजें। TV पर लागू करें चुनें। Safari अपनी HEIC सुविधा इस्तेमाल करता है; Chrome, Firefox और अन्य आधुनिक ब्राउज़र ज़रूरत पर शामिल स्थानीय डिकोडर इस्तेमाल करते हैं। रूपांतरण फ़ोन पर होता है, किसी बाहरी सेवा पर नहीं। रद्द करने या दूसरी फ़ाइल चुनने से रूपांतरण रुकता है। इनपुट: 32 MiB और 5 करोड़ पिक्सेल; आउटपुट: अधिकतम 1080p और 2 MiB। विफल हो तो दूसरी फोटो या JPG/PNG चुनें। यह फ़ोन पेज के लिए है, Mac ऐप के लिए नहीं।</p>
+<h2 id="अपना-clean-your-tv-सेट-करें">अपना Clean Your TV सेट करें</h2>
+<p>थीम चुनने से पहले <strong>Debloat</strong> में चुनें कि LG के विज्ञापन, सुझाव, गोपनीयता और सूचनाओं की कौन-सी सेटिंग बदलनी हैं। हर परिणाम जाँचें। यदि इंस्टॉलर मूल मान पढ़ नहीं पाता, तो उसे अपने-आप वापस लाने के लिए सहेज भी नहीं सकता। वर्तमान सेटिंग रखने के लिए <strong>Debloat छोड़ें</strong> चुनें।</p>
+<p>अगर टीवी बदलाव स्वीकार नहीं करता है, तो <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/PRIVACY.md">रिमोट से गोपनीयता सेटिंग बदलने की गाइड (अंग्रेज़ी में)</a> में अपने मॉडल के चरण देखें।</p>
+<p>यदि टीवी यह सेटिंग उपलब्ध कराता है, तो दोनों संस्करणों में LG के प्रचार स्ट्रीम बंद किए जा सकते हैं।</p>
+<p>गोपनीयता में आप LG को डीबग लॉग और खराबी के लॉग भेजना अलग-अलग बंद कर सकते हैं। जिस सेटिंग का मूल मान पढ़ा नहीं जा सकता, उसे छोड़ दिया जाता है। No-root में फ़र्मवेयर बदलाव को अस्वीकार कर सकता है। कुछ टीवी चालू होने पर डीबग लॉग फिर से भेजने लगते हैं। टीवी रीस्टार्ट करने के बाद सेटिंग जाँचें।</p>
+<p>एक बदलाव वापस लेने के लिए टीवी के उसी सहेजे गए कनेक्शन से रखरखाव में Debloat खोलें। सहेजी गई सेटिंग चुनें, उसका मूल मान जाँचें और पुष्टि करें। समर्थित टीवी पर LG Channels को अपने आप शुरू होने से रोकने के लिए सभी सेटिंग → सामान्य → चैनल → LG Channels अपने आप शुरू करें में जाकर बंद चुनें।</p>
+<p>Root संस्करण में रखरखाव → Debloat → विज्ञापन और ट्रैकिंग डोमेन ब्लॉक करना खोलें। चालू करने पर इस टीवी पर चुने हुए डोमेन ब्लॉक होंगे। बंद करने पर मूल hosts फ़ाइल वापस आ जाएगी। कुछ ऐप में फिर भी विज्ञापन दिख सकते हैं। Root अपडेट के बाद इस सेटिंग को दोबारा जाँचें।</p>
+<p>हटाते समय आप सहेजी गई मूल Debloat सेटिंग वापस ला सकते हैं। बहाली छोड़ने पर ये सेटिंग बदले बिना ऐप हटाना जारी रहेगा।</p>
+<p>सफल स्थापना के बाद Classic, Liquid Glass या Ribbon चुनें और मौसम चालू या बंद करें। Ribbon मौसम का समर्थन नहीं करता; Liquid Glass संक्षिप्त प्रारूप दिखाता है। इंटरनेट कनेक्शन से शहर का अनुमान लगता है; Home सेटिंग में बदल सकते हैं।</p>
+<p>Developer Mode वाले No-root में स्वतः नवीनीकरण उपलब्ध है; आधिकारिक टाइमर देखते रहें। मौजूदा root SSH से किए गए नए No-root इंस्टॉलेशन में Developer Mode टैब छिपा रहता है। Root में Homebrew Channel से LG फर्मवेयर अपडेट, सुरक्षा अपडेट सहित, रोके जा सकते हैं; Homebrew Channel से वास्तविक पुनः आरंभ आवश्यक है। CYTV अपडेट अलग हैं।</p>
+<p>वर्तमान सेटिंग रखें से अनुकूलन छोड़ें। स्विच मोड की सुविधा का वर्तमान चालू या बंद स्थिति दिखाता है। न बदली गई सेटिंग बनी रहती है। Root पुनः स्थापना ऊपर बताए अनुसार CYTV सेटिंग हटाती है। TV पर रूप जाँचें और अपुष्ट विकल्प दोबारा कोशिश से पहले Home सेटिंग में जाँचें।</p>
+<h2 id="रूट-वाले-टीवी-पर-अपडेट">रूट वाले टीवी पर अपडेट</h2>
+<p>अगर Root में केवल <strong>सॉफ़्टवेयर अपडेट → रिकवरी</strong> दिखता है, तो स्थिति और रिकवरी के विकल्प देखने के लिए इसे खोलें। इस स्थिति में टीवी से अपडेट नहीं किया जा सकता।</p>
+<p>यदि स्वयं अपडेट होने वाला System Updater सेट है, तो रूट वाले टीवी पर Root या No-root के लिए <strong>सॉफ़्टवेयर अपडेट → अपडेट केंद्र खोलें → सभी अपडेट करें</strong> चुनें। पूरा होने तक टीवी चालू रखें। केवल अपडेटर ठीक करने के लिए Home खोलें और <strong>सॉफ़्टवेयर अपडेट → अपडेट केंद्र खोलें → रिकवरी → System Updater फिर से इंस्टॉल करें</strong> चुनें; Home और आपकी सेटिंग्स सुरक्षित रहेंगी। रूट के बिना No-root में अब भी कंप्यूटर से इंस्टॉल करना होता है। Ribbon वाला No-root अपडेट लगाने के लिए इस पूरे अपडेट या कंप्यूटर पर इंस्टॉलर का उपयोग करें। पुराना अलग Home Updater दिखा सकता है कि हस्ताक्षरित अपडेट उपलब्ध नहीं है।</p>
+<ul>
+<li>अगर इंस्टॉलर में <strong>Root (प्रायोगिक)</strong> दिखा था, तो टीवी से अपडेट न करें और System Updater सेट अप न करें। नया संस्करण पाने के लिए कंप्यूटर से Root फिर से इंस्टॉल करना होगा। <strong>Root फिर स्थापित करें?</strong> की पुष्टि तभी करें जब आप CYTV की सहेजी हुई सेटिंग्स खोने के लिए तैयार हों।</li>
+<li>Root की सामान्य इंस्टॉलेशन में <strong>सभी अपडेट करें</strong> तभी चुनें जब बटन सक्रिय हो और सूची में <strong>Home नियंत्रण रनटाइम</strong> दिखे।</li>
+<li>पुराना अलग <strong>Root अपडेटर</strong> केवल Home को अपडेट करता है। Root की सामान्य इंस्टॉलेशन को पूरी तरह अपडेट करने के लिए <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/UPDATES.md#update-an-older-root-installation-from-a-computer">पहले System Updater सेट अप करें</a> और फिर <strong>इस कंप्यूटर से Root अपडेट करें</strong> चुनें।</li>
+</ul>
+<p>अगर इंस्टॉलेशन का प्रकार साफ़ न हो, अपडेट उपलब्ध न हो या रिकवरी अधूरी हो, तो रुकें। कंप्यूटर पर <strong>रखरखाव → टीवी की स्थिति जाँचें</strong> चुनें और सहेजे गए कनेक्शन का इस्तेमाल करें।</p></article></div></main><footer class="site-footer"><a class="footer-mark" href="/hi/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70" loading="lazy"></a><p>LG webOS के लिए स्वतंत्र ओपन सोर्स परियोजना। LG से संबद्ध नहीं।</p><div><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">GitHub पर सोर्स</a><a href="/hi/help/">मदद और रिकवरी</a><a href="/hi/articles/">गाइड</a><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest">प्रकाशित डाउनलोड</a></div></footer></body></html>

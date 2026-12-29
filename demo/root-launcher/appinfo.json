@@ -1,0 +1,30 @@
+{
+  "id": "com.cleanyourtv.root.preview",
+  "version": "1.29.0",
+  "vendor": "tv-vibehack",
+  "type": "web",
+  "main": "index.html",
+  "title": "Clean Your TV Home",
+  "icon": "home-root-icon.png",
+  "largeIcon": "home-root-largeIcon.png",
+  "bgColor": "#000000",
+  "iconColor": "#241d19",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "defaultWindowType": "card",
+  "transparent": false,
+  "noSplashOnLaunch": true,
+  "spinnerOnLaunch": false,
+  "requiredACG": [
+    "application.launcher",
+    "network.query"
+  ],
+  "supportGIP": true,
+  "needNetworkToLaunchOnBoot": false,
+  "titleVisible": true,
+  "systemUpdateProtocol": 1,
+  "themeEngineVersion": "1.23.5",
+  "appCategory": [
+    "home"
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cytv.click/sitemap.xml

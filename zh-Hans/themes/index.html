@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>主题 | Clean Your TV — LG webOS</title><meta name="description" content="从 Classic、Liquid Glass 或 Ribbon 开始，也可以探索社区主题。在电视的设置 → 主题中切换。浏览器演示可比较布局；电视功能均为模拟。"><link rel="canonical" href="https://cytv.click/zh-Hans/themes/"><link rel="alternate" hreflang="en" href="https://cytv.click/en/themes/"><link rel="alternate" hreflang="de" href="https://cytv.click/de/themes/"><link rel="alternate" hreflang="es" href="https://cytv.click/es/themes/"><link rel="alternate" hreflang="pt-BR" href="https://cytv.click/pt-BR/themes/"><link rel="alternate" hreflang="fr" href="https://cytv.click/fr/themes/"><link rel="alternate" hreflang="it" href="https://cytv.click/it/themes/"><link rel="alternate" hreflang="ko" href="https://cytv.click/ko/themes/"><link rel="alternate" hreflang="hi" href="https://cytv.click/hi/themes/"><link rel="alternate" hreflang="pl" href="https://cytv.click/pl/themes/"><link rel="alternate" hreflang="ru" href="https://cytv.click/ru/themes/"><link rel="alternate" hreflang="zh-Hans" href="https://cytv.click/zh-Hans/themes/"><link rel="alternate" hreflang="zh-Hant" href="https://cytv.click/zh-Hant/themes/"><link rel="alternate" hreflang="cs" href="https://cytv.click/cs/themes/"><link rel="alternate" hreflang="x-default" href="https://cytv.click/en/themes/"><link rel="icon" type="image/svg+xml" href="/assets/symbol-color.svg"><meta property="og:type" content="website"><meta property="og:title" content="主题 | Clean Your TV — LG webOS"><meta property="og:description" content="从 Classic、Liquid Glass 或 Ribbon 开始，也可以探索社区主题。在电视的设置 → 主题中切换。浏览器演示可比较布局；电视功能均为模拟。"><meta property="og:url" content="https://cytv.click/zh-Hans/themes/"><meta property="og:image" content="https://cytv.click/assets/classic.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#202022"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cytv.click/#website","url":"https://cytv.click/","name":"Clean Your TV","inLanguage":["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"]},{"@type":"WebPage","@id":"https://cytv.click/zh-Hans/themes/#webpage","url":"https://cytv.click/zh-Hans/themes/","name":"主题 | Clean Your TV — LG webOS","description":"从 Classic、Liquid Glass 或 Ribbon 开始，也可以探索社区主题。在电视的设置 → 主题中切换。浏览器演示可比较布局；电视功能均为模拟。","inLanguage":"zh-Hans","isPartOf":{"@id":"https://cytv.click/#website"}}]}</script><script>(function(){const locales = ["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"];
+const base = "/";
+const root = false;
+
+      const languageKey = 'cytv-website-language';
+      function browserLocale(value) {
+        const tag = String(value).toLowerCase();
+        const exact = locales.find((code) => code.toLowerCase() === tag);
+        if (exact) return exact;
+        const parts = tag.split('-');
+        if (parts[0] === 'zh') {
+          if (parts.includes('hant')) return 'zh-Hant';
+          if (parts.includes('hans')) return 'zh-Hans';
+          return parts.some((part) => ['tw', 'hk', 'mo'].includes(part))
+            ? 'zh-Hant'
+            : 'zh-Hans';
+        }
+        return locales.find((code) => code.toLowerCase().split('-')[0] === parts[0]);
+      }
+      if (root) {
+        if (location.hash === '#root' || location.hash === '#no-root') {
+          location.replace(base + 'demo/' + location.search + location.hash);
+        } else {
+          let saved;
+          try { saved = localStorage.getItem(languageKey); } catch {}
+          const languages = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language];
+          const selected = locales.includes(saved)
+            ? saved
+            : languages.map(browserLocale).find(Boolean) || 'en';
+          location.replace(base + selected + '/' + location.search + location.hash);
+        }
+      }
+      document.addEventListener('click', (event) => {
+        const link = event.target instanceof Element
+          ? event.target.closest('.languages a[hreflang]')
+          : null;
+        const selected = link?.getAttribute('hreflang');
+        if (locales.includes(selected)) {
+          try { localStorage.setItem(languageKey, selected); } catch {}
+        }
+      });
+    })();</script><link rel="stylesheet" href="/_astro/404.DdzB90W-.css"><link rel="stylesheet" href="/_astro/_section_.BwCp2jHm.css"></head><body><header class="site-header"><div class="header-inner"><a class="skip skip-link" href="#content">跳到正文</a><a class="brand" href="/zh-Hans/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70"></a><nav class="primary-nav" aria-label="了解 Clean Your TV"><a href="/zh-Hans/">首页</a><a href="/zh-Hans/install/">安装</a><a href="/zh-Hans/editions/">Root 与 No-root</a><a href="/zh-Hans/compatibility/">兼容性</a><a href="/zh-Hans/themes/" aria-current="page">主题</a><a href="/zh-Hans/help/">帮助与恢复</a><a href="/zh-Hans/articles/">使用指南</a></nav><details class="mobile-menu" name="site-navigation"><summary>菜单</summary><nav aria-label="了解 Clean Your TV"><a href="/zh-Hans/">首页</a><a href="/zh-Hans/install/">安装</a><a href="/zh-Hans/editions/">Root 与 No-root</a><a href="/zh-Hans/compatibility/">兼容性</a><a href="/zh-Hans/themes/" aria-current="page">主题</a><a href="/zh-Hans/help/">帮助与恢复</a><a href="/zh-Hans/articles/">使用指南</a></nav></details><details class="languages" name="site-navigation"><summary>语言: <span>简体中文</span></summary><nav aria-label="语言"><a href="/en/themes/" hreflang="en" lang="en">English</a><a href="/de/themes/" hreflang="de" lang="de">Deutsch</a><a href="/es/themes/" hreflang="es" lang="es">Español</a><a href="/pt-BR/themes/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/themes/" hreflang="fr" lang="fr">Français</a><a href="/it/themes/" hreflang="it" lang="it">Italiano</a><a href="/ko/themes/" hreflang="ko" lang="ko">한국어</a><a href="/hi/themes/" hreflang="hi" lang="hi">हिन्दी</a><a href="/pl/themes/" hreflang="pl" lang="pl">Polski</a><a href="/ru/themes/" hreflang="ru" lang="ru">Русский</a><a href="/zh-Hans/themes/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a><a href="/zh-Hant/themes/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/cs/themes/" hreflang="cs" lang="cs">Čeština</a></nav></details></div></header><main id="content" tabindex="-1"><div class="article-shell"><aside class="article-nav"><a href="/zh-Hans/" class="back">Clean Your TV</a><nav aria-label="了解 Clean Your TV"><a href="/zh-Hans/install/">安装</a><a href="/zh-Hans/editions/">Root 与 No-root</a><a href="/zh-Hans/compatibility/">兼容性</a><a href="/zh-Hans/themes/" aria-current="page">主题</a><a href="/zh-Hans/help/">帮助与恢复</a></nav><a class="button secondary" href="/demo/">体验演示</a></aside><article class="prose"><h1>主题</h1><p class="lead">从 Classic、Liquid Glass 或 Ribbon 开始，也可以探索社区主题。在电视的设置 → 主题中切换。浏览器演示可比较布局；电视功能均为模拟。</p><figure><img src="/assets/classic.jpg" alt="主题预览: Classic" width="1920" height="1080" loading="lazy"><figcaption>Classic</figcaption></figure><figure><img src="/assets/liquid-glass.jpg" alt="主题预览: Liquid Glass" width="1920" height="1080" loading="lazy"><figcaption>Liquid Glass</figcaption></figure><figure><img src="/assets/ribbon.jpg" alt="主题预览: Ribbon" width="1920" height="1080" loading="lazy"><figcaption>Ribbon</figcaption></figure><a class="button secondary" href="/demo/">体验演示</a><hr><p>此启动器不会移除其他 LG 页面上的广告，也不会提供 root 权限。设置完成后可以关闭电脑。</p><div class="actions"><a class="button" href="/zh-Hans/install/">安装</a><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest">已发布的下载</a></div></article></div></main><footer class="site-footer"><a class="footer-mark" href="/zh-Hans/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70" loading="lazy"></a><p>面向 LG webOS 的独立开源项目，与 LG 无隶属关系。</p><div><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">GitHub 源代码</a><a href="/zh-Hans/help/">帮助与恢复</a><a href="/zh-Hans/articles/">使用指南</a><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest">已发布的下载</a></div></footer></body></html>

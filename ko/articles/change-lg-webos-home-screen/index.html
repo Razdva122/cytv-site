@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LG webOS TV의 홈 화면을 바꾸는 방법 | Clean Your TV — LG webOS</title><meta name="description" content="Clean Your TV로 LG webOS 홈 화면을 꾸며 보세요. 런처가 바꾸는 부분, 에디션 선택 방법과 설치 전 확인 사항을 알아봅니다."><link rel="canonical" href="https://cytv.click/ko/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="en" href="https://cytv.click/en/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="de" href="https://cytv.click/de/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="es" href="https://cytv.click/es/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="pt-BR" href="https://cytv.click/pt-BR/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="fr" href="https://cytv.click/fr/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="it" href="https://cytv.click/it/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="ko" href="https://cytv.click/ko/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="hi" href="https://cytv.click/hi/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="pl" href="https://cytv.click/pl/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="ru" href="https://cytv.click/ru/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="zh-Hans" href="https://cytv.click/zh-Hans/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="zh-Hant" href="https://cytv.click/zh-Hant/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="cs" href="https://cytv.click/cs/articles/change-lg-webos-home-screen/"><link rel="alternate" hreflang="x-default" href="https://cytv.click/en/articles/change-lg-webos-home-screen/"><link rel="icon" type="image/svg+xml" href="/assets/symbol-color.svg"><meta property="og:type" content="article"><meta property="og:title" content="LG webOS TV의 홈 화면을 바꾸는 방법 | Clean Your TV — LG webOS"><meta property="og:description" content="Clean Your TV로 LG webOS 홈 화면을 꾸며 보세요. 런처가 바꾸는 부분, 에디션 선택 방법과 설치 전 확인 사항을 알아봅니다."><meta property="og:url" content="https://cytv.click/ko/articles/change-lg-webos-home-screen/"><meta property="og:image" content="https://cytv.click/assets/classic.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#202022"><meta property="article:modified_time" content="2026-11-09"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cytv.click/#website","url":"https://cytv.click/","name":"Clean Your TV","inLanguage":["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"]},{"@type":"WebPage","@id":"https://cytv.click/ko/articles/change-lg-webos-home-screen/#webpage","url":"https://cytv.click/ko/articles/change-lg-webos-home-screen/","name":"LG webOS TV의 홈 화면을 바꾸는 방법 | Clean Your TV — LG webOS","description":"Clean Your TV로 LG webOS 홈 화면을 꾸며 보세요. 런처가 바꾸는 부분, 에디션 선택 방법과 설치 전 확인 사항을 알아봅니다.","inLanguage":"ko","isPartOf":{"@id":"https://cytv.click/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://cytv.click/ko/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://cytv.click/ko/articles/"},{"@type":"ListItem","position":3,"name":"LG webOS TV의 홈 화면을 바꾸는 방법","item":"https://cytv.click/ko/articles/change-lg-webos-home-screen/"}]},{"@type":"Article","@id":"https://cytv.click/ko/articles/change-lg-webos-home-screen/#article","headline":"LG webOS TV의 홈 화면을 바꾸는 방법","description":"Clean Your TV로 LG webOS 홈 화면을 꾸며 보세요. 런처가 바꾸는 부분, 에디션 선택 방법과 설치 전 확인 사항을 알아봅니다.","inLanguage":"ko","dateModified":"2026-11-09","mainEntityOfPage":"https://cytv.click/ko/articles/change-lg-webos-home-screen/","author":{"@type":"Organization","name":"Clean Your TV","url":"https://github.com/Razdva122/clean-your-tv-lg-webos"}}]}</script><script>(function(){const locales = ["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"];
+const base = "/";
+const root = false;
+
+      const languageKey = 'cytv-website-language';
+      function browserLocale(value) {
+        const tag = String(value).toLowerCase();
+        const exact = locales.find((code) => code.toLowerCase() === tag);
+        if (exact) return exact;
+        const parts = tag.split('-');
+        if (parts[0] === 'zh') {
+          if (parts.includes('hant')) return 'zh-Hant';
+          if (parts.includes('hans')) return 'zh-Hans';
+          return parts.some((part) => ['tw', 'hk', 'mo'].includes(part))
+            ? 'zh-Hant'
+            : 'zh-Hans';
+        }
+        return locales.find((code) => code.toLowerCase().split('-')[0] === parts[0]);
+      }
+      if (root) {
+        if (location.hash === '#root' || location.hash === '#no-root') {
+          location.replace(base + 'demo/' + location.search + location.hash);
+        } else {
+          let saved;
+          try { saved = localStorage.getItem(languageKey); } catch {}
+          const languages = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language];
+          const selected = locales.includes(saved)
+            ? saved
+            : languages.map(browserLocale).find(Boolean) || 'en';
+          location.replace(base + selected + '/' + location.search + location.hash);
+        }
+      }
+      document.addEventListener('click', (event) => {
+        const link = event.target instanceof Element
+          ? event.target.closest('.languages a[hreflang]')
+          : null;
+        const selected = link?.getAttribute('hreflang');
+        if (locales.includes(selected)) {
+          try { localStorage.setItem(languageKey, selected); } catch {}
+        }
+      });
+    })();</script><link rel="stylesheet" href="/_astro/404.DdzB90W-.css"><link rel="stylesheet" href="/_astro/index.BTpCdUi8.css"></head><body><header class="site-header"><div class="header-inner"><a class="skip skip-link" href="#content">본문으로 이동</a><a class="brand" href="/ko/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70"></a><nav class="primary-nav" aria-label="Clean Your TV 알아보기"><a href="/ko/">홈</a><a href="/ko/install/">설치</a><a href="/ko/editions/">Root와 No-root</a><a href="/ko/compatibility/">호환성</a><a href="/ko/themes/">테마</a><a href="/ko/help/">도움말 및 복구</a><a href="/ko/articles/">가이드</a></nav><details class="mobile-menu" name="site-navigation"><summary>메뉴</summary><nav aria-label="Clean Your TV 알아보기"><a href="/ko/">홈</a><a href="/ko/install/">설치</a><a href="/ko/editions/">Root와 No-root</a><a href="/ko/compatibility/">호환성</a><a href="/ko/themes/">테마</a><a href="/ko/help/">도움말 및 복구</a><a href="/ko/articles/">가이드</a></nav></details><details class="languages" name="site-navigation"><summary>언어: <span>한국어</span></summary><nav aria-label="언어"><a href="/en/articles/change-lg-webos-home-screen/" hreflang="en" lang="en">English</a><a href="/de/articles/change-lg-webos-home-screen/" hreflang="de" lang="de">Deutsch</a><a href="/es/articles/change-lg-webos-home-screen/" hreflang="es" lang="es">Español</a><a href="/pt-BR/articles/change-lg-webos-home-screen/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/articles/change-lg-webos-home-screen/" hreflang="fr" lang="fr">Français</a><a href="/it/articles/change-lg-webos-home-screen/" hreflang="it" lang="it">Italiano</a><a href="/ko/articles/change-lg-webos-home-screen/" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="/hi/articles/change-lg-webos-home-screen/" hreflang="hi" lang="hi">हिन्दी</a><a href="/pl/articles/change-lg-webos-home-screen/" hreflang="pl" lang="pl">Polski</a><a href="/ru/articles/change-lg-webos-home-screen/" hreflang="ru" lang="ru">Русский</a><a href="/zh-Hans/articles/change-lg-webos-home-screen/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-Hant/articles/change-lg-webos-home-screen/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/cs/articles/change-lg-webos-home-screen/" hreflang="cs" lang="cs">Čeština</a></nav></details></div></header><main id="content" tabindex="-1"><article class="editorial shell"><header class="editorial-heading"><nav class="breadcrumbs" aria-label="홈 / 가이드"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/articles/">가이드</a></li><li><span aria-current="page">LG webOS TV의 홈 화면을 바꾸는 방법</span></li></ol></nav><h1>LG webOS TV의 홈 화면을 바꾸는 방법</h1><p class="article-meta"><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">Clean Your TV</a><span>수정일 <time datetime="2026-11-09">2026년 11월 9일</time></span></p></header><details class="mobile-toc"><summary>목차</summary><nav aria-label="목차"><a href="#무엇을-바꿀-수-있나요">무엇을 바꿀 수 있나요?</a><a href="#어떤-설치-방식을-선택해야-하나요">어떤 설치 방식을 선택해야 하나요?</a><a href="#현재-설정을-바꾸기-전에">현재 설정을 바꾸기 전에</a><a href="#lg-home으로-돌아가려면-어떻게-하나요">LG Home으로 돌아가려면 어떻게 하나요?</a><a href="#출처와-다음-단계">출처와 다음 단계</a></nav></details><div class="editorial-grid"><aside class="editorial-toc"><p>목차</p><nav aria-label="목차"><a href="#무엇을-바꿀-수-있나요">무엇을 바꿀 수 있나요?</a><a href="#어떤-설치-방식을-선택해야-하나요">어떤 설치 방식을 선택해야 하나요?</a><a href="#현재-설정을-바꾸기-전에">현재 설정을 바꾸기 전에</a><a href="#lg-home으로-돌아가려면-어떻게-하나요">LG Home으로 돌아가려면 어떻게 하나요?</a><a href="#출처와-다음-단계">출처와 다음 단계</a></nav></aside><div class="prose editorial-prose"><div class="article-body"><p>Clean Your TV는 LG webOS TV용 대체 홈 화면입니다. 앱을 원하는 순서로 배치하고, 테마와 맞춤 설정 가능한 독을 사용할 수 있습니다. 설정을 마치면 TV에서 실행되므로 컴퓨터를 꺼도 됩니다. Home 버튼을 처리할 수 있는지는 TV, 펌웨어, 리모컨과 설치 방식에 따라 다릅니다.</p>
+<h2 id="무엇을-바꿀-수-있나요">무엇을 바꿀 수 있나요?</h2>
+<p>런처는 TV 앱을 찾아 실행하는 화면을 바꿉니다. 즐겨찾기를 정리하고 Classic, Liquid Glass, Ribbon 등의 레이아웃을 선택할 수 있습니다. 설치 전에 <a href="/demo/">브라우저 데모</a>에서 레이아웃을 비교해 보세요. 데모의 TV 조작은 시뮬레이션이므로 실제 TV와의 호환성을 확인할 수는 없습니다.</p>
+<p>대체 런처는 webOS 펌웨어를 교체하거나 유료 스트리밍을 무료로 이용하게 해 주지 않으며, 다른 앱 안의 광고를 제거하지도 않습니다. 화면 설정, 입력과 스트리밍 서비스는 TV의 별도 기능으로 남습니다. 더 조용한 홈 화면이 목적이라면 <a href="/ko/articles/lg-tv-home-screen-ads/">광고와 관련해 달라지는 점</a>을 읽어 보세요.</p>
+<h2 id="어떤-설치-방식을-선택해야-하나요">어떤 설치 방식을 선택해야 하나요?</h2>
+<p>LG 개발자 모드가 활성화된 TV에는 No-root를 사용하세요. TV에서 실행되는 Home Helper가 지원되는 환경에서 Home 버튼을 처리합니다. 개발자 모드는 계속 활성 상태여야 하며, 세션이 만료되면 직접 설치한 앱이 제거될 수 있습니다.</p>
+<p>Root는 TV에 이미 정상 작동하는 루트 접근 권한이 있고 런타임 및 서비스 요구 사항을 충족할 때만 사용하세요. Clean Your TV 설치 프로그램은 TV에 루트 권한을 부여하지 않습니다. 이미 루팅된 환경 위에 개발자 모드를 켜거나 두 Home 라우팅 방식을 동시에 실행하지 마세요. <a href="/ko/articles/root-vs-no-root/">에디션 안내</a>에서 각 방식의 차이를 확인할 수 있습니다.</p>
+<h2 id="현재-설정을-바꾸기-전에">현재 설정을 바꾸기 전에</h2>
+<ol>
+<li>정확한 모델명, 펌웨어, webOS 버전과 리모컨 종류를 기록하세요. <a href="/ko/compatibility/">요구 사항 및 TV 사용 결과</a>와 비교하세요. 각 보고서는 기록된 구성에만 적용됩니다.</li>
+<li><a href="/ko/install/">설치 안내</a>를 따르고 그곳에 연결된 정식 배포 설치 프로그램을 사용하세요. 설정 중에는 TV와 설치 기기가 서로 통신할 수 있는 네트워크에 있어야 합니다.</li>
+<li>설정 후 앱 실행과 Home 동작을 확인하고, 소리, 대기 모드 진입·복귀, 완전히 껐다 켜기도 각각 확인하세요. 패키지 설치 성공만으로 이런 동작이 검증되지는 않습니다.</li>
+</ol>
+<h2 id="lg-home으로-돌아가려면-어떻게-하나요">LG Home으로 돌아가려면 어떻게 하나요?</h2>
+<p>현재 지원되는 에디션에서는 2초 안에 Home 버튼을 세 번 짧게 누르면 긴급 종료가 실행됩니다. Home Helper 0.6.13 이하의 이전 버전에서는 Home 버튼을 2초 동안 길게 누릅니다. LG Home을 한 번 여는 것과 지속적인 Home 라우팅을 끄는 것은 서로 다른 작업입니다. 설치한 에디션에 맞는 <a href="/ko/help/#home-button">복구 안내</a>를 따르세요. 시작 동작을 바꾸기 전에 복구 경로를 확보해 두세요.</p>
+<h2 id="출처와-다음-단계">출처와 다음 단계</h2>
+<ul>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/EDITIONS.md">프로젝트 에디션 및 조작 참고 문서</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/INSTALL.md">프로젝트 설치 및 사전 요구 사항</a></li>
+<li><a href="/ko/articles/lg-developer-mode/">개발자 모드: No-root 환경을 계속 사용하기</a></li>
+</ul></div><nav class="related-articles" aria-label="관련 가이드"><h2>관련 가이드</h2><ul><li><a href="/ko/articles/lg-tv-home-screen-ads/">LG TV 홈 화면 광고와 대체 런처로 달라지는 점<span aria-hidden="true"> ↗</span></a></li><li><a href="/ko/articles/root-vs-no-root/">LG webOS 런처의 Root와 No-root 비교<span aria-hidden="true"> ↗</span></a></li><li><a href="/ko/articles/lg-developer-mode/">No-root webOS 런처를 위한 LG 개발자 모드<span aria-hidden="true"> ↗</span></a></li></ul></nav></div></div></article></main><footer class="site-footer"><a class="footer-mark" href="/ko/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70" loading="lazy"></a><p>LG webOS를 위한 독립 오픈 소스 프로젝트입니다. LG와 제휴 관계가 없습니다.</p><div><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">GitHub 소스 코드</a><a href="/ko/help/">도움말 및 복구</a><a href="/ko/articles/">가이드</a><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest">공개 버전 다운로드</a></div></footer></body></html>

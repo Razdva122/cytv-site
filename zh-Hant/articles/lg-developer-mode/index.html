@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>No-root webOS 啟動器與 LG 開發者模式 | Clean Your TV — LG webOS</title><meta name="description" content="了解 Clean Your TV No-root 為何需要 LG 開發者模式、工作階段到期如何影響側載應用程式，以及啟動器消失後該檢查什麼。"><link rel="canonical" href="https://cytv.click/zh-Hant/articles/lg-developer-mode/"><link rel="alternate" hreflang="en" href="https://cytv.click/en/articles/lg-developer-mode/"><link rel="alternate" hreflang="de" href="https://cytv.click/de/articles/lg-developer-mode/"><link rel="alternate" hreflang="es" href="https://cytv.click/es/articles/lg-developer-mode/"><link rel="alternate" hreflang="pt-BR" href="https://cytv.click/pt-BR/articles/lg-developer-mode/"><link rel="alternate" hreflang="fr" href="https://cytv.click/fr/articles/lg-developer-mode/"><link rel="alternate" hreflang="it" href="https://cytv.click/it/articles/lg-developer-mode/"><link rel="alternate" hreflang="ko" href="https://cytv.click/ko/articles/lg-developer-mode/"><link rel="alternate" hreflang="hi" href="https://cytv.click/hi/articles/lg-developer-mode/"><link rel="alternate" hreflang="pl" href="https://cytv.click/pl/articles/lg-developer-mode/"><link rel="alternate" hreflang="ru" href="https://cytv.click/ru/articles/lg-developer-mode/"><link rel="alternate" hreflang="zh-Hans" href="https://cytv.click/zh-Hans/articles/lg-developer-mode/"><link rel="alternate" hreflang="zh-Hant" href="https://cytv.click/zh-Hant/articles/lg-developer-mode/"><link rel="alternate" hreflang="cs" href="https://cytv.click/cs/articles/lg-developer-mode/"><link rel="alternate" hreflang="x-default" href="https://cytv.click/en/articles/lg-developer-mode/"><link rel="icon" type="image/svg+xml" href="/assets/symbol-color.svg"><meta property="og:type" content="article"><meta property="og:title" content="No-root webOS 啟動器與 LG 開發者模式 | Clean Your TV — LG webOS"><meta property="og:description" content="了解 Clean Your TV No-root 為何需要 LG 開發者模式、工作階段到期如何影響側載應用程式，以及啟動器消失後該檢查什麼。"><meta property="og:url" content="https://cytv.click/zh-Hant/articles/lg-developer-mode/"><meta property="og:image" content="https://cytv.click/assets/classic.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#202022"><meta property="article:modified_time" content="2026-11-09"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cytv.click/#website","url":"https://cytv.click/","name":"Clean Your TV","inLanguage":["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"]},{"@type":"WebPage","@id":"https://cytv.click/zh-Hant/articles/lg-developer-mode/#webpage","url":"https://cytv.click/zh-Hant/articles/lg-developer-mode/","name":"No-root webOS 啟動器與 LG 開發者模式 | Clean Your TV — LG webOS","description":"了解 Clean Your TV No-root 為何需要 LG 開發者模式、工作階段到期如何影響側載應用程式，以及啟動器消失後該檢查什麼。","inLanguage":"zh-Hant","isPartOf":{"@id":"https://cytv.click/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://cytv.click/zh-Hant/"},{"@type":"ListItem","position":2,"name":"使用指南","item":"https://cytv.click/zh-Hant/articles/"},{"@type":"ListItem","position":3,"name":"No-root webOS 啟動器與 LG 開發者模式","item":"https://cytv.click/zh-Hant/articles/lg-developer-mode/"}]},{"@type":"Article","@id":"https://cytv.click/zh-Hant/articles/lg-developer-mode/#article","headline":"No-root webOS 啟動器與 LG 開發者模式","description":"了解 Clean Your TV No-root 為何需要 LG 開發者模式、工作階段到期如何影響側載應用程式，以及啟動器消失後該檢查什麼。","inLanguage":"zh-Hant","dateModified":"2026-11-09","mainEntityOfPage":"https://cytv.click/zh-Hant/articles/lg-developer-mode/","author":{"@type":"Organization","name":"Clean Your TV","url":"https://github.com/Razdva122/clean-your-tv-lg-webos"}}]}</script><script>(function(){const locales = ["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"];
+const base = "/";
+const root = false;
+
+      const languageKey = 'cytv-website-language';
+      function browserLocale(value) {
+        const tag = String(value).toLowerCase();
+        const exact = locales.find((code) => code.toLowerCase() === tag);
+        if (exact) return exact;
+        const parts = tag.split('-');
+        if (parts[0] === 'zh') {
+          if (parts.includes('hant')) return 'zh-Hant';
+          if (parts.includes('hans')) return 'zh-Hans';
+          return parts.some((part) => ['tw', 'hk', 'mo'].includes(part))
+            ? 'zh-Hant'
+            : 'zh-Hans';
+        }
+        return locales.find((code) => code.toLowerCase().split('-')[0] === parts[0]);
+      }
+      if (root) {
+        if (location.hash === '#root' || location.hash === '#no-root') {
+          location.replace(base + 'demo/' + location.search + location.hash);
+        } else {
+          let saved;
+          try { saved = localStorage.getItem(languageKey); } catch {}
+          const languages = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language];
+          const selected = locales.includes(saved)
+            ? saved
+            : languages.map(browserLocale).find(Boolean) || 'en';
+          location.replace(base + selected + '/' + location.search + location.hash);
+        }
+      }
+      document.addEventListener('click', (event) => {
+        const link = event.target instanceof Element
+          ? event.target.closest('.languages a[hreflang]')
+          : null;
+        const selected = link?.getAttribute('hreflang');
+        if (locales.includes(selected)) {
+          try { localStorage.setItem(languageKey, selected); } catch {}
+        }
+      });
+    })();</script><link rel="stylesheet" href="/_astro/404.DdzB90W-.css"><link rel="stylesheet" href="/_astro/index.BTpCdUi8.css"></head><body><header class="site-header"><div class="header-inner"><a class="skip skip-link" href="#content">跳至內文</a><a class="brand" href="/zh-Hant/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70"></a><nav class="primary-nav" aria-label="認識 Clean Your TV"><a href="/zh-Hant/">首頁</a><a href="/zh-Hant/install/">安裝</a><a href="/zh-Hant/editions/">Root 與 No-root</a><a href="/zh-Hant/compatibility/">相容性</a><a href="/zh-Hant/themes/">佈景主題</a><a href="/zh-Hant/help/">說明與復原</a><a href="/zh-Hant/articles/">使用指南</a></nav><details class="mobile-menu" name="site-navigation"><summary>選單</summary><nav aria-label="認識 Clean Your TV"><a href="/zh-Hant/">首頁</a><a href="/zh-Hant/install/">安裝</a><a href="/zh-Hant/editions/">Root 與 No-root</a><a href="/zh-Hant/compatibility/">相容性</a><a href="/zh-Hant/themes/">佈景主題</a><a href="/zh-Hant/help/">說明與復原</a><a href="/zh-Hant/articles/">使用指南</a></nav></details><details class="languages" name="site-navigation"><summary>語言: <span>繁體中文</span></summary><nav aria-label="語言"><a href="/en/articles/lg-developer-mode/" hreflang="en" lang="en">English</a><a href="/de/articles/lg-developer-mode/" hreflang="de" lang="de">Deutsch</a><a href="/es/articles/lg-developer-mode/" hreflang="es" lang="es">Español</a><a href="/pt-BR/articles/lg-developer-mode/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/articles/lg-developer-mode/" hreflang="fr" lang="fr">Français</a><a href="/it/articles/lg-developer-mode/" hreflang="it" lang="it">Italiano</a><a href="/ko/articles/lg-developer-mode/" hreflang="ko" lang="ko">한국어</a><a href="/hi/articles/lg-developer-mode/" hreflang="hi" lang="hi">हिन्दी</a><a href="/pl/articles/lg-developer-mode/" hreflang="pl" lang="pl">Polski</a><a href="/ru/articles/lg-developer-mode/" hreflang="ru" lang="ru">Русский</a><a href="/zh-Hans/articles/lg-developer-mode/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-Hant/articles/lg-developer-mode/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a><a href="/cs/articles/lg-developer-mode/" hreflang="cs" lang="cs">Čeština</a></nav></details></div></header><main id="content" tabindex="-1"><article class="editorial shell"><header class="editorial-heading"><nav class="breadcrumbs" aria-label="首頁 / 使用指南"><ol><li><a href="/zh-Hant/">首頁</a></li><li><a href="/zh-Hant/articles/">使用指南</a></li><li><span aria-current="page">No-root webOS 啟動器與 LG 開發者模式</span></li></ol></nav><h1>No-root webOS 啟動器與 LG 開發者模式</h1><p class="article-meta"><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">Clean Your TV</a><span>更新日期 <time datetime="2026-11-09">2026年11月9日</time></span></p></header><details class="mobile-toc"><summary>目錄</summary><nav aria-label="目錄"><a href="#開發者模式提供什麼">開發者模式提供什麼？</a><a href="#準備電視與安裝裝置">準備電視與安裝裝置</a><a href="#維持工作階段有效">維持工作階段有效</a><a href="#啟動器消失或-home-鍵開啟-lg-home怎麼辦">啟動器消失，或 Home 鍵開啟 LG Home，怎麼辦？</a><a href="#資料來源與延伸閱讀">資料來源與延伸閱讀</a></nav></details><div class="editorial-grid"><aside class="editorial-toc"><p>目錄</p><nav aria-label="目錄"><a href="#開發者模式提供什麼">開發者模式提供什麼？</a><a href="#準備電視與安裝裝置">準備電視與安裝裝置</a><a href="#維持工作階段有效">維持工作階段有效</a><a href="#啟動器消失或-home-鍵開啟-lg-home怎麼辦">啟動器消失，或 Home 鍵開啟 LG Home，怎麼辦？</a><a href="#資料來源與延伸閱讀">資料來源與延伸閱讀</a></nav></aside><div class="prose editorial-prose"><div class="article-body"><p>LG 開發者模式讓你不必取得電視的 root 權限，就能安裝及測試 webOS TV 應用程式。Clean Your TV No-root 使用這種存取方式，並搭配電視端的 Home Helper。開發者模式的工作階段有時間限制：請在 LG 的 Developer Mode 應用程式中查看剩餘時間，並在到期前延長，讓側載的應用程式持續可用。</p>
+<h2 id="開發者模式提供什麼">開發者模式提供什麼？</h2>
+<p>開發者模式提供開發用途的存取權限，不會提供 root 權限，也不保證 Home 鍵輔助工具在所有型號上都能運作。Clean Your TV 仍會檢查執行環境與輸入方面的需求。一般商店應用程式、側載應用程式與已取得 root 權限的系統，使用的存取途徑各不相同。</p>
+<p>No-root 只能用於合適的開發者模式環境。如果電視已取得 root 權限，不要再在其上啟用開發者模式。請先閱讀 <a href="/zh-Hant/articles/root-vs-no-root/">Root 與 No-root 比較</a>及<a href="/zh-Hant/compatibility/">相容性需求</a>。</p>
+<h2 id="準備電視與安裝裝置">準備電視與安裝裝置</h2>
+<p>確切步驟請遵循<a href="/zh-Hant/install/">目前的安裝指南</a>。你需要 LG 的 Developer Mode 應用程式、必要的 LG 開發者帳號登入，以及配對用的 Key Server。電視與電腦或支援的 Android 裝置必須連上可互相通訊的網路。即使兩台裝置都能上網，訪客網路或用戶端隔離仍可能阻止設定。</p>
+<p>請妥善保管配對金鑰與連線資訊，不要公開。使用指南中連結的正式發布安裝程式，不要把任意下載的 IPK 檔案當成完整的 Home 鍵設定方案。安裝完成後，啟動器與 Helper 都在電視上執行，電腦可以關機。</p>
+<h2 id="維持工作階段有效">維持工作階段有效</h2>
+<p>開啟 LG 的 Developer Mode 應用程式，查看工作階段剩餘時間，並在具備所需連線的情況下延長。應遵循 LG 目前的說明，不要依賴舊文章中固定不變的時數。嘗試續期不代表成功：操作後，請再次檢查顯示的剩餘時間。</p>
+<p>Clean Your TV 提供選用的自動續期功能，預設關閉。即使啟用，仍應持續檢查實際的開發者模式狀態。這項功能不會取消 LG 的工作階段要求，也不能讓已停用的模式永久有效。</p>
+<h2 id="啟動器消失或-home-鍵開啟-lg-home怎麼辦">啟動器消失，或 Home 鍵開啟 LG Home，怎麼辦？</h2>
+<p>重複安裝前，先檢查開發者模式。LG 文件說明，停用開發者模式或讓工作階段到期，可能會解除安裝開發用應用程式。工作階段到期與 Home Helper 緊急停止、配對問題或安裝中斷是不同情況。</p>
+<p>如果開發用應用程式已被移除，請依文件恢復開發者模式，再根據實際狀態使用安裝程式的引導設定或復原功能。如果應用程式仍在，但 Home 鍵導向已停止，請查看 <a href="/zh-Hant/help/#home-button">Home 鍵說明</a>。如果先前的操作中斷，請使用<a href="/zh-Hant/help/#interrupted">復原指南</a>，不要刪除系統檔案。復原後，應另外驗證 Home 鍵行為。</p>
+<h2 id="資料來源與延伸閱讀">資料來源與延伸閱讀</h2>
+<ul>
+<li><a href="https://webostv.developer.lge.com/develop/getting-started/developer-mode-app">LG：使用 Developer Mode 應用程式</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/INSTALL.md">專案 No-root 安裝指南</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md">專案復原參考</a></li>
+</ul></div><nav class="related-articles" aria-label="相關指南"><h2>相關指南</h2><ul><li><a href="/zh-Hant/articles/change-lg-webos-home-screen/">如何更換 LG webOS 電視的主畫面<span aria-hidden="true"> ↗</span></a></li><li><a href="/zh-Hant/articles/lg-tv-home-screen-ads/">LG 電視主畫面廣告：更換啟動器能改變什麼<span aria-hidden="true"> ↗</span></a></li><li><a href="/zh-Hant/articles/root-vs-no-root/">LG webOS 啟動器：Root 與 No-root 如何選擇<span aria-hidden="true"> ↗</span></a></li></ul></nav></div></div></article></main><footer class="site-footer"><a class="footer-mark" href="/zh-Hant/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70" loading="lazy"></a><p>適用於 LG webOS 的獨立開源專案，與 LG 無隸屬關係。</p><div><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">GitHub 原始碼</a><a href="/zh-Hant/help/">說明與復原</a><a href="/zh-Hant/articles/">使用指南</a><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest">已發佈的下載</a></div></footer></body></html>

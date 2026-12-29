@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LG webOS 启动器：Root 与 No-root 如何选择 | Clean Your TV — LG webOS</title><meta name="description" content="为 LG webOS 电视选择合适的 Clean Your TV 版本，在安装前比较访问权限、开发者模式维护、Home 键控制和恢复方式。"><link rel="canonical" href="https://cytv.click/zh-Hans/articles/root-vs-no-root/"><link rel="alternate" hreflang="en" href="https://cytv.click/en/articles/root-vs-no-root/"><link rel="alternate" hreflang="de" href="https://cytv.click/de/articles/root-vs-no-root/"><link rel="alternate" hreflang="es" href="https://cytv.click/es/articles/root-vs-no-root/"><link rel="alternate" hreflang="pt-BR" href="https://cytv.click/pt-BR/articles/root-vs-no-root/"><link rel="alternate" hreflang="fr" href="https://cytv.click/fr/articles/root-vs-no-root/"><link rel="alternate" hreflang="it" href="https://cytv.click/it/articles/root-vs-no-root/"><link rel="alternate" hreflang="ko" href="https://cytv.click/ko/articles/root-vs-no-root/"><link rel="alternate" hreflang="hi" href="https://cytv.click/hi/articles/root-vs-no-root/"><link rel="alternate" hreflang="pl" href="https://cytv.click/pl/articles/root-vs-no-root/"><link rel="alternate" hreflang="ru" href="https://cytv.click/ru/articles/root-vs-no-root/"><link rel="alternate" hreflang="zh-Hans" href="https://cytv.click/zh-Hans/articles/root-vs-no-root/"><link rel="alternate" hreflang="zh-Hant" href="https://cytv.click/zh-Hant/articles/root-vs-no-root/"><link rel="alternate" hreflang="cs" href="https://cytv.click/cs/articles/root-vs-no-root/"><link rel="alternate" hreflang="x-default" href="https://cytv.click/en/articles/root-vs-no-root/"><link rel="icon" type="image/svg+xml" href="/assets/symbol-color.svg"><meta property="og:type" content="article"><meta property="og:title" content="LG webOS 启动器：Root 与 No-root 如何选择 | Clean Your TV — LG webOS"><meta property="og:description" content="为 LG webOS 电视选择合适的 Clean Your TV 版本，在安装前比较访问权限、开发者模式维护、Home 键控制和恢复方式。"><meta property="og:url" content="https://cytv.click/zh-Hans/articles/root-vs-no-root/"><meta property="og:image" content="https://cytv.click/assets/classic.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#202022"><meta property="article:modified_time" content="2026-11-09"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cytv.click/#website","url":"https://cytv.click/","name":"Clean Your TV","inLanguage":["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"]},{"@type":"WebPage","@id":"https://cytv.click/zh-Hans/articles/root-vs-no-root/#webpage","url":"https://cytv.click/zh-Hans/articles/root-vs-no-root/","name":"LG webOS 启动器：Root 与 No-root 如何选择 | Clean Your TV — LG webOS","description":"为 LG webOS 电视选择合适的 Clean Your TV 版本，在安装前比较访问权限、开发者模式维护、Home 键控制和恢复方式。","inLanguage":"zh-Hans","isPartOf":{"@id":"https://cytv.click/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://cytv.click/zh-Hans/"},{"@type":"ListItem","position":2,"name":"使用指南","item":"https://cytv.click/zh-Hans/articles/"},{"@type":"ListItem","position":3,"name":"LG webOS 启动器：Root 与 No-root 如何选择","item":"https://cytv.click/zh-Hans/articles/root-vs-no-root/"}]},{"@type":"Article","@id":"https://cytv.click/zh-Hans/articles/root-vs-no-root/#article","headline":"LG webOS 启动器：Root 与 No-root 如何选择","description":"为 LG webOS 电视选择合适的 Clean Your TV 版本，在安装前比较访问权限、开发者模式维护、Home 键控制和恢复方式。","inLanguage":"zh-Hans","dateModified":"2026-11-09","mainEntityOfPage":"https://cytv.click/zh-Hans/articles/root-vs-no-root/","author":{"@type":"Organization","name":"Clean Your TV","url":"https://github.com/Razdva122/clean-your-tv-lg-webos"}}]}</script><script>(function(){const locales = ["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"];
+const base = "/";
+const root = false;
+
+      const languageKey = 'cytv-website-language';
+      function browserLocale(value) {
+        const tag = String(value).toLowerCase();
+        const exact = locales.find((code) => code.toLowerCase() === tag);
+        if (exact) return exact;
+        const parts = tag.split('-');
+        if (parts[0] === 'zh') {
+          if (parts.includes('hant')) return 'zh-Hant';
+          if (parts.includes('hans')) return 'zh-Hans';
+          return parts.some((part) => ['tw', 'hk', 'mo'].includes(part))
+            ? 'zh-Hant'
+            : 'zh-Hans';
+        }
+        return locales.find((code) => code.toLowerCase().split('-')[0] === parts[0]);
+      }
+      if (root) {
+        if (location.hash === '#root' || location.hash === '#no-root') {
+          location.replace(base + 'demo/' + location.search + location.hash);
+        } else {
+          let saved;
+          try { saved = localStorage.getItem(languageKey); } catch {}
+          const languages = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language];
+          const selected = locales.includes(saved)
+            ? saved
+            : languages.map(browserLocale).find(Boolean) || 'en';
+          location.replace(base + selected + '/' + location.search + location.hash);
+        }
+      }
+      document.addEventListener('click', (event) => {
+        const link = event.target instanceof Element
+          ? event.target.closest('.languages a[hreflang]')
+          : null;
+        const selected = link?.getAttribute('hreflang');
+        if (locales.includes(selected)) {
+          try { localStorage.setItem(languageKey, selected); } catch {}
+        }
+      });
+    })();</script><link rel="stylesheet" href="/_astro/404.DdzB90W-.css"><link rel="stylesheet" href="/_astro/index.BTpCdUi8.css"></head><body><header class="site-header"><div class="header-inner"><a class="skip skip-link" href="#content">跳到正文</a><a class="brand" href="/zh-Hans/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70"></a><nav class="primary-nav" aria-label="了解 Clean Your TV"><a href="/zh-Hans/">首页</a><a href="/zh-Hans/install/">安装</a><a href="/zh-Hans/editions/">Root 与 No-root</a><a href="/zh-Hans/compatibility/">兼容性</a><a href="/zh-Hans/themes/">主题</a><a href="/zh-Hans/help/">帮助与恢复</a><a href="/zh-Hans/articles/">使用指南</a></nav><details class="mobile-menu" name="site-navigation"><summary>菜单</summary><nav aria-label="了解 Clean Your TV"><a href="/zh-Hans/">首页</a><a href="/zh-Hans/install/">安装</a><a href="/zh-Hans/editions/">Root 与 No-root</a><a href="/zh-Hans/compatibility/">兼容性</a><a href="/zh-Hans/themes/">主题</a><a href="/zh-Hans/help/">帮助与恢复</a><a href="/zh-Hans/articles/">使用指南</a></nav></details><details class="languages" name="site-navigation"><summary>语言: <span>简体中文</span></summary><nav aria-label="语言"><a href="/en/articles/root-vs-no-root/" hreflang="en" lang="en">English</a><a href="/de/articles/root-vs-no-root/" hreflang="de" lang="de">Deutsch</a><a href="/es/articles/root-vs-no-root/" hreflang="es" lang="es">Español</a><a href="/pt-BR/articles/root-vs-no-root/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/articles/root-vs-no-root/" hreflang="fr" lang="fr">Français</a><a href="/it/articles/root-vs-no-root/" hreflang="it" lang="it">Italiano</a><a href="/ko/articles/root-vs-no-root/" hreflang="ko" lang="ko">한국어</a><a href="/hi/articles/root-vs-no-root/" hreflang="hi" lang="hi">हिन्दी</a><a href="/pl/articles/root-vs-no-root/" hreflang="pl" lang="pl">Polski</a><a href="/ru/articles/root-vs-no-root/" hreflang="ru" lang="ru">Русский</a><a href="/zh-Hans/articles/root-vs-no-root/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a><a href="/zh-Hant/articles/root-vs-no-root/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/cs/articles/root-vs-no-root/" hreflang="cs" lang="cs">Čeština</a></nav></details></div></header><main id="content" tabindex="-1"><article class="editorial shell"><header class="editorial-heading"><nav class="breadcrumbs" aria-label="首页 / 使用指南"><ol><li><a href="/zh-Hans/">首页</a></li><li><a href="/zh-Hans/articles/">使用指南</a></li><li><span aria-current="page">LG webOS 启动器：Root 与 No-root 如何选择</span></li></ol></nav><h1>LG webOS 启动器：Root 与 No-root 如何选择</h1><p class="article-meta"><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">Clean Your TV</a><span>更新日期 <time datetime="2026-11-09">2026年11月9日</time></span></p></header><details class="mobile-toc"><summary>目录</summary><nav aria-label="目录"><a href="#no-root-有哪些要求">No-root 有哪些要求？</a><a href="#root-有哪些要求">Root 有哪些要求？</a><a href="#维护和恢复有什么不同">维护和恢复有什么不同？</a><a href="#安装前检查电视">安装前检查电视</a><a href="#来源与后续阅读">来源与后续阅读</a></nav></details><div class="editorial-grid"><aside class="editorial-toc"><p>目录</p><nav aria-label="目录"><a href="#no-root-有哪些要求">No-root 有哪些要求？</a><a href="#root-有哪些要求">Root 有哪些要求？</a><a href="#维护和恢复有什么不同">维护和恢复有什么不同？</a><a href="#安装前检查电视">安装前检查电视</a><a href="#来源与后续阅读">来源与后续阅读</a></nav></aside><div class="prose editorial-prose"><div class="article-body"><p>如果 LG 电视使用开发者模式，请选择 No-root。只有电视已经拥有可用的 root 权限和兼容服务时，才选择 Root。两个 Clean Your TV 版本提供相同的主屏幕界面，安装后都在电视上运行。安装程序不会获取 root 权限，也不会刷写固件。</p>
+<h2 id="no-root-有哪些要求">No-root 有哪些要求？</h2>
+<p>No-root 在设置时使用 LG 开发者模式、Key Server 和本地配对。Home Helper 在电视上运行，并在设备和固件支持时处理 Home 键。日常使用不需要一直开着电脑或手机。</p>
+<p>需要持续维护的是开发者模式：请在会话过期前延长有效期。LG 提醒，通过开发者模式安装的应用可能在模式关闭或会话过期后被移除。项目的自动续期选项是可选的功能，默认关闭，不应把它当作保证。使用此版本前，请阅读<a href="/zh-Hans/articles/lg-developer-mode/">开发者模式指南</a>。</p>
+<h2 id="root-有哪些要求">Root 有哪些要求？</h2>
+<p>Root 使用现有的 root SSH 访问权限、兼容的电视服务，以及受支持的输入和运行环境功能。仅有 root 权限并不能证明兼容。安装程序会检查环境；不要绕过未通过的前提条件，也不要通过替换系统运行环境强行通过检查。</p>
+<p>Root 使用独立的软件包和 Home 键路由方式。不要在现有的 root 环境上启用开发者模式，使用 Root 路由前应停止 No-root Home Helper。选择版本是根据已经具备的访问权限来决定，而不是选择一个能为电视获取 root 权限的按钮。</p>
+<h2 id="维护和恢复有什么不同">维护和恢复有什么不同？</h2>
+<ul>
+<li><strong>日常使用：</strong> 两个版本都在电视上运行，通过启动器使用应用和主题。</li>
+<li><strong>No-root 维护：</strong> 保持开发者模式有效，并保留 Helper 所需的配对与连接条件。</li>
+<li><strong>Root 维护：</strong> 保持独立恢复服务及其所需运行环境可用。能否更新取决于已安装版本和受支持的更新途径；仅有 root 权限不会启用 OTA。</li>
+<li><strong>紧急退出：</strong> 当前受支持的版本使用两秒内短按 Home 键三次。Home Helper 0.6.13 及更早版本则使用长按两秒。</li>
+</ul>
+<p>紧急停止后，必须主动操作才能重新启动持续路由。No-root 需打开 Home Helper 并选择 Start Helper；Root 需在 Home 设置中使用 Change Home。请参阅<a href="/zh-Hans/editions/">版本比较</a>和<a href="/zh-Hans/help/#home-button">恢复帮助</a>。</p>
+<h2 id="安装前检查电视">安装前检查电视</h2>
+<p>准备好准确的型号、固件、webOS 和遥控器信息，再阅读<a href="/zh-Hans/compatibility/">兼容性页面</a>。实测结果对应特定配置。设置后请分别测试 Home 键、应用启动、声音、待机和冷启动。软件包能安装，不代表所有功能都能正常工作。</p>
+<p>使用<a href="/zh-Hans/install/">正式发布的安装程序和安装指南</a>。如果已有可用配置并打算切换版本，请按照文档中的迁移和移除步骤操作，不要将一个版本直接覆盖安装到另一个版本上。</p>
+<h2 id="来源与后续阅读">来源与后续阅读</h2>
+<ul>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/EDITIONS.md">项目版本比较</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/COMPATIBILITY.md">项目要求与已知限制</a></li>
+<li><a href="/zh-Hans/articles/change-lg-webos-home-screen/">更换主屏幕带来的变化</a></li>
+</ul></div><nav class="related-articles" aria-label="相关指南"><h2>相关指南</h2><ul><li><a href="/zh-Hans/articles/change-lg-webos-home-screen/">如何更换 LG webOS 电视的主屏幕<span aria-hidden="true"> ↗</span></a></li><li><a href="/zh-Hans/articles/lg-tv-home-screen-ads/">LG 电视主屏幕广告：更换启动器能改变什么<span aria-hidden="true"> ↗</span></a></li><li><a href="/zh-Hans/articles/lg-developer-mode/">No-root webOS 启动器与 LG 开发者模式<span aria-hidden="true"> ↗</span></a></li></ul></nav></div></div></article></main><footer class="site-footer"><a class="footer-mark" href="/zh-Hans/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70" loading="lazy"></a><p>面向 LG webOS 的独立开源项目，与 LG 无隶属关系。</p><div><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">GitHub 源代码</a><a href="/zh-Hans/help/">帮助与恢复</a><a href="/zh-Hans/articles/">使用指南</a><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest">已发布的下载</a></div></footer></body></html>

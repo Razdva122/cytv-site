@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Installation | Clean Your TV — LG webOS</title><meta name="description" content="Install Clean Your TV on LG webOS with the computer or Android installer. Read Developer Mode and existing-root requirements, controls and recovery steps."><link rel="canonical" href="https://cytv.click/en/install/"><link rel="alternate" hreflang="en" href="https://cytv.click/en/install/"><link rel="alternate" hreflang="de" href="https://cytv.click/de/install/"><link rel="alternate" hreflang="es" href="https://cytv.click/es/install/"><link rel="alternate" hreflang="pt-BR" href="https://cytv.click/pt-BR/install/"><link rel="alternate" hreflang="fr" href="https://cytv.click/fr/install/"><link rel="alternate" hreflang="it" href="https://cytv.click/it/install/"><link rel="alternate" hreflang="ko" href="https://cytv.click/ko/install/"><link rel="alternate" hreflang="hi" href="https://cytv.click/hi/install/"><link rel="alternate" hreflang="pl" href="https://cytv.click/pl/install/"><link rel="alternate" hreflang="ru" href="https://cytv.click/ru/install/"><link rel="alternate" hreflang="zh-Hans" href="https://cytv.click/zh-Hans/install/"><link rel="alternate" hreflang="zh-Hant" href="https://cytv.click/zh-Hant/install/"><link rel="alternate" hreflang="cs" href="https://cytv.click/cs/install/"><link rel="alternate" hreflang="x-default" href="https://cytv.click/en/install/"><link rel="icon" type="image/svg+xml" href="/assets/symbol-color.svg"><meta property="og:type" content="website"><meta property="og:title" content="Installation | Clean Your TV — LG webOS"><meta property="og:description" content="Install Clean Your TV on LG webOS with the computer or Android installer. Read Developer Mode and existing-root requirements, controls and recovery steps."><meta property="og:url" content="https://cytv.click/en/install/"><meta property="og:image" content="https://cytv.click/assets/classic.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#202022"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cytv.click/#website","url":"https://cytv.click/","name":"Clean Your TV","inLanguage":["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"]},{"@type":"WebPage","@id":"https://cytv.click/en/install/#webpage","url":"https://cytv.click/en/install/","name":"Installation | Clean Your TV — LG webOS","description":"Install Clean Your TV on LG webOS with the computer or Android installer. Read Developer Mode and existing-root requirements, controls and recovery steps.","inLanguage":"en","isPartOf":{"@id":"https://cytv.click/#website"}}]}</script><script>(function(){const locales = ["en","de","es","pt-BR","fr","it","ko","hi","pl","ru","zh-Hans","zh-Hant","cs"];
+const base = "/";
+const root = false;
+
+      const languageKey = 'cytv-website-language';
+      function browserLocale(value) {
+        const tag = String(value).toLowerCase();
+        const exact = locales.find((code) => code.toLowerCase() === tag);
+        if (exact) return exact;
+        const parts = tag.split('-');
+        if (parts[0] === 'zh') {
+          if (parts.includes('hant')) return 'zh-Hant';
+          if (parts.includes('hans')) return 'zh-Hans';
+          return parts.some((part) => ['tw', 'hk', 'mo'].includes(part))
+            ? 'zh-Hant'
+            : 'zh-Hans';
+        }
+        return locales.find((code) => code.toLowerCase().split('-')[0] === parts[0]);
+      }
+      if (root) {
+        if (location.hash === '#root' || location.hash === '#no-root') {
+          location.replace(base + 'demo/' + location.search + location.hash);
+        } else {
+          let saved;
+          try { saved = localStorage.getItem(languageKey); } catch {}
+          const languages = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language];
+          const selected = locales.includes(saved)
+            ? saved
+            : languages.map(browserLocale).find(Boolean) || 'en';
+          location.replace(base + selected + '/' + location.search + location.hash);
+        }
+      }
+      document.addEventListener('click', (event) => {
+        const link = event.target instanceof Element
+          ? event.target.closest('.languages a[hreflang]')
+          : null;
+        const selected = link?.getAttribute('hreflang');
+        if (locales.includes(selected)) {
+          try { localStorage.setItem(languageKey, selected); } catch {}
+        }
+      });
+    })();</script><link rel="stylesheet" href="/_astro/404.DdzB90W-.css"><link rel="stylesheet" href="/_astro/_section_.BwCp2jHm.css"></head><body><header class="site-header"><div class="header-inner"><a class="skip skip-link" href="#content">Skip to content</a><a class="brand" href="/en/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70"></a><nav class="primary-nav" aria-label="Explore Clean Your TV"><a href="/en/">Home</a><a href="/en/install/" aria-current="page">Installation</a><a href="/en/editions/">Root or No-root</a><a href="/en/compatibility/">Compatibility</a><a href="/en/themes/">Themes</a><a href="/en/help/">Help and recovery</a><a href="/en/articles/">Articles</a></nav><details class="mobile-menu" name="site-navigation"><summary>Menu</summary><nav aria-label="Explore Clean Your TV"><a href="/en/">Home</a><a href="/en/install/" aria-current="page">Installation</a><a href="/en/editions/">Root or No-root</a><a href="/en/compatibility/">Compatibility</a><a href="/en/themes/">Themes</a><a href="/en/help/">Help and recovery</a><a href="/en/articles/">Articles</a></nav></details><details class="languages" name="site-navigation"><summary>Language: <span>English</span></summary><nav aria-label="Language"><a href="/en/install/" hreflang="en" lang="en" aria-current="true">English</a><a href="/de/install/" hreflang="de" lang="de">Deutsch</a><a href="/es/install/" hreflang="es" lang="es">Español</a><a href="/pt-BR/install/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/install/" hreflang="fr" lang="fr">Français</a><a href="/it/install/" hreflang="it" lang="it">Italiano</a><a href="/ko/install/" hreflang="ko" lang="ko">한국어</a><a href="/hi/install/" hreflang="hi" lang="hi">हिन्दी</a><a href="/pl/install/" hreflang="pl" lang="pl">Polski</a><a href="/ru/install/" hreflang="ru" lang="ru">Русский</a><a href="/zh-Hans/install/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-Hant/install/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/cs/install/" hreflang="cs" lang="cs">Čeština</a></nav></details></div></header><main id="content" tabindex="-1"><div class="article-shell"><aside class="article-nav"><a href="/en/" class="back">Clean Your TV</a><nav aria-label="Explore Clean Your TV"><a href="/en/install/" aria-current="page">Installation</a><a href="/en/editions/">Root or No-root</a><a href="/en/compatibility/">Compatibility</a><a href="/en/themes/">Themes</a><a href="/en/help/">Help and recovery</a></nav><a class="button secondary" href="/demo/">Try the demo</a></aside><article class="prose"><h1 id="clean-your-tv--user-guide">Clean Your TV — user guide</h1>
+<p>Clean Your TV gives your LG webOS TV a personal Home screen: your apps in your order, without sponsored rows in this menu. Install from a computer or Android phone; the computer can be switched off afterward.</p>
+<h2 id="1-download-the-installer">1. Download the installer</h2>
+<p>Click the picture for your device. The buttons download the latest published release. For a Mac, choose Apple Silicon (M1 or newer) or Intel; check Apple menu → About This Mac.</p>
+<p><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-windows-x64-desktop.zip"><img src="/assets/downloads/windows.svg" alt="Download — Windows x64"></a>
+<a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-macos-arm64.zip"><img src="/assets/downloads/macos-arm64.svg" alt="Download — macOS Apple Silicon"></a>
+<a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-macos-x64.zip"><img src="/assets/downloads/macos-x64.svg" alt="Download — macOS Intel"></a>
+<a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-linux-x64.deb"><img src="/assets/downloads/linux.svg" alt="Download — Linux x64"></a>
+<a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest/download/cytv-android-arm64.apk"><img src="/assets/downloads/android.svg" alt="Download — Android ARM64"></a></p>
+<p>If <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/README.md#install-with-homebrew-channel">Homebrew Channel</a> lists both installers, choose <strong>CYTV Root Setup</strong> only on a rooted TV. With Developer Mode and no root, open <strong>CYTV No-root Setup</strong>. Confirm adding the catalog, install CYTV Home and then CYTV Helper, and reopen Setup after each installation. At 2/2 open Helper and approve LG pairing.</p>
+<p>If Setup cannot check the previous Helper, make sure it is stopped and select <strong>Check again</strong>.</p>
+<p>If installation stops in <strong>CYTV Root Setup</strong>, reopen it and select <strong>Check status</strong>. If <strong>Continue original operation</strong> appears, select it instead of starting over.</p>
+<p><a id="choose-an-edition"></a></p>
+<p><a id="before-installation"></a></p>
+<h2 id="2-choose-an-edition">2. Choose an edition</h2>
+<p>Turn on the TV and connect it and your computer or phone to the same home network. Allow CYTV Local Network access when asked.</p>
+<ul>
+<li><strong>No-root</strong> — if you do not have root access. Set up Developer Mode below.</li>
+<li><strong>Root</strong> — if you already have root SSH access. The installer does not root the TV. Do not enable Developer Mode on that TV; keep SSH access and recovery data.</li>
+</ul>
+<p>Choose Root once. The installer selects the compatible package automatically. If it warns that automatic updates are unavailable, review the limits before confirming.</p>
+<p>If the installer offers <strong>No-root</strong>, you can continue with your existing root SSH connection. Developer Mode is unnecessary for this option.</p>
+<p><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/INSTALL.md">Detailed installation guide</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/COMPATIBILITY.md">Compatibility</a></p>
+<h3 id="developer-mode-setup-no-root">Developer Mode setup (No-root)</h3>
+<p>Developer Mode lets CYTV install apps on a TV without root.</p>
+<ol>
+<li>On the TV, open LG Apps, search for Developer Mode and install it.</li>
+<li>Open Developer Mode and sign in with your LG Developer account. Create an account at <a href="https://webostv.developer.lge.com">LG Developer</a> if needed.</li>
+<li>Turn on Dev Mode Status. The TV restarts. Open Developer Mode again.</li>
+<li>Turn on Key Server and leave Developer Mode open. Its IP Address is the TV address to enter in CYTV.</li>
+<li>Enter Passphrase: the six characters shown in Developer Mode on the TV. Match uppercase and lowercase letters.</li>
+</ol>
+<p>Use the code from the TV, not your LG account password. If no code is visible, turn on Key Server.</p>
+<p>Pairing is a separate step: when the TV asks, approve CYTV with your remote. If the TV rejects the request, confirm the retry in CYTV. It uses the same TV connection.</p>
+<p>If the TV remote-control connection is refused, leave the TV on and check access to TCP port 3001 from your computer. Then choose <strong>Try again</strong> in the desktop installer.</p>
+<p>If a first No-root setup warns that it could not read HDMI inputs, you can continue with the applications it found.</p>
+<p>Keep Developer Mode active: open it before the timer runs out and press EXTEND while the TV is online. If it expires, LG can remove these apps.</p>
+<p><a id="install-and-select-a-language"></a></p>
+<h2 id="3-open-the-installer">3. Open the installer</h2>
+<ul>
+<li><strong>Windows x64:</strong> Download <code>cytv-windows-x64-desktop.zip</code>, choose <strong>Extract All</strong> in File Explorer, then open <code>cytv-desktop/cytv-desktop.exe</code>. Keep the <code>_internal</code> folder beside it.</li>
+<li><strong>macOS 13+:</strong> extract <code>cytv-macos-arm64.zip</code> (Apple Silicon) or <code>cytv-macos-x64.zip</code> (Intel), move <code>cytv.app</code> into Applications and open it. Allow Local Network access. If blocked, use Privacy &#x26; Security → Open Anyway only for a trusted project download; do not disable Gatekeeper.</li>
+<li><strong>Linux x64:</strong> on Ubuntu 22.04+, Debian 12+ or Mint 21+, open <code>cytv-linux-x64.deb</code> in the graphical package installer, install, then open Clean Your TV from the applications menu. Desktop libraries may require Internet access. Linux ARM is not included.</li>
+</ul>
+<p><strong>Android ARM64:</strong> use a 64-bit ARM phone with Android 7+ and WebView/Chrome 108+. Open the downloaded APK and allow installation from that source if Android asks. Open CYTV; choose the language at the top right. Update without uninstalling or clearing data.</p>
+<p>The desktop wizard selects your system language automatically; its language selector saves an explicit choice. On the TV, open <strong>Settings → Language</strong> and select a language, or the system/automatic option to follow the TV language. Installer and TV preferences are separate. The supported codes are listed in the <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/LANGUAGES.md">language index</a>.</p>
+<h2 id="4-install-on-your-tv">4. Install on your TV</h2>
+<ol>
+<li>On a computer, choose <strong>Set up my TV</strong> and select your TV from the list. If it’s missing, enter its IP address or choose <strong>Extended search</strong>, select your home network and click <strong>Search this network</strong>. This contacts other devices on the selected network. On Android, search your network and select your TV, or enter its IP address manually.</li>
+<li>Choose <strong>No-root</strong> or <strong>Root</strong> and check the selected TV before continuing. For No-root, follow the Developer Mode guide one step at a time, or skip it if the TV is ready.</li>
+<li>For No-root, enter the code from Developer Mode and approve the TV prompt. For Root, use your existing SSH credentials; approve a new SSH identity only for your own TV on a trusted network. If a saved key has changed, stop and investigate.</li>
+<li>Follow the wizard. Keep the TV on, stay on the same network and leave CYTV open until it finishes. Do not force-stop the Android app.</li>
+</ol>
+<p>The star link on the results screen opens the project on GitHub. You can close the installer without following it.</p>
+<p><strong>Maintenance → Check storage only</strong>. Choose a paired No-root TV (Developer Mode). Estimates only. No packages will be sent.</p>
+<p>If Home stays invisible after a No-root installation with Developer Mode, select <strong>Full-screen Home</strong> when reviewing versions on your computer. Ribbon will cover the video. To switch back, clear the checkbox at the next supported update.</p>
+<p>For a first No-root installation in Developer Mode, CYTV may show two storage estimates if the full package does not fit. Confirm only if you want 1080p videos and still images without bundled 4K videos. Enter cancels. If interrupted, keep the saved connection and recovery data. Recovery can finish setup only if every package is verified. An interruption may require a separate uninstall. Only verified packages from this setup can be removed.</p>
+<p>If 1080p is unavailable, check the reason below the storage estimate. If the check cannot confirm a fresh installation, keep the files on the TV and share the diagnostic report.</p>
+<p>If icon downloads are slow on desktop, skip the remaining icons to continue setup.</p>
+<p>On desktop, after a successful connection check, choose <strong>Continue setup</strong> to keep the same TV connection and edition. The wizard explains any previous installation; technical results are under <strong>Details</strong>. If an earlier operation needs recovery, use the offered recovery action first. Setup checks installed versions and asks for confirmation before changes. The wizard rechecks saved restart requests; a restart is requested only when the current cleanup confirms it is needed.</p>
+<p>If Root setup offers to replace the current Home integration, confirm only if you want to restore LG Home and continue. Declining keeps the current Home in use.</p>
+<p>For Root setup, the installer automatically uses verified internal temporary storage when needed; no USB drive is required, and if the storage check fails, keep the recovery data and save a diagnostic report.</p>
+<p><a id="unreleased-candidate-root-setup-through-homebrew"></a></p>
+<h3 id="if-cytv-installer-is-already-open-on-your-tv">If CYTV Installer is already open on your TV</h3>
+<p>Choose <strong>Install and activate</strong> and confirm once. The Installer sets up Root Home, Root Updater and System Updater together. Root Home will open with the Home button unless emergency-off is active. If the Installer directs you to a computer for Root, continue there. If it offers No-root, use the computer or Android installer.</p>
+<p>With Ribbon selected in No-root or standard Root Home, Home starts with your wallpaper and cards. While using a full-screen app or HDMI, press Home to show the cards over the picture. Back hides them and returns to the same screen. To move a card in the ribbon, hold OK on the card until the arrows appear. Release OK, then press Left or Right to move the card. Press OK to save or Back to cancel.</p>
+<p>After installation, <strong>Set up your TV</strong> opens in Root Home. Choose a built-in theme under <strong>Themes</strong>, or open <strong>Adjust LG settings</strong> to select the ad and recommendation settings you want to change. Check each result after choosing <strong>Apply selected settings</strong>. To undo changes with a saved original value, select the settings and choose <strong>Restore selected settings</strong>. To continue to the launcher, choose <strong>Open Home</strong>. To return later, open <strong>Settings → Advanced → Set up your TV</strong>.</p>
+<p>If the installer reports a problem, follow the step shown on the screen. Choose <strong>Save diagnostic report</strong> to keep a copy on this TV. Use <strong>Open saved report</strong> in the installer or tile recovery to read it again or scan its QR code with a phone. The checklist shows completed checks, the active stage and any failure. After scanning the QR code, download the JSON report or open the prefilled GitHub issue. Add a short description before submitting.</p>
+<p>To uninstall from the TV, open <strong>Settings → Advanced → Clean Your TV recovery</strong> in Root Home, then choose <strong>Remove complete product</strong> and confirm. If asked for a full restart, restart the TV, reopen Clean Your TV and continue the same removal. After removal is verified, you can remove the Installer tile from the result screen.</p>
+<h3 id="home-chooser-optional-root">Home Chooser (optional, Root)</h3>
+<p>If the TV installer requires Home Chooser, install it and open it once before installing Home. If Clean Your TV already controls the Home button, restore LG Home in Clean Your TV first. Then select your launcher in Home Chooser.</p>
+<p>When Home Chooser is installed, <strong>CYTV Root Setup</strong> uses it to manage the Home button. If another launcher is active before installation, choose <strong>Open Home Chooser</strong>, select LG Home and return to Setup. After installation, choose <strong>Open Home Chooser</strong> and select <strong>Clean Your TV Home</strong>. Without Home Chooser, <strong>Clean Your TV</strong> handles Home directly.</p>
+<p><strong>Computer or Android</strong></p>
+<p>If <a href="https://github.com/webosbrew/home-chooser">Home Chooser</a> is installed from Homebrew Channel, Root setup shows an extra step, <strong>How should the Home button work?</strong> Without Home Chooser this step is not shown.</p>
+<ul>
+<li><strong>CYTV Home Replace</strong> (default): Clean Your TV controls the Home button with <strong>Change Home</strong>.</li>
+<li><strong>Home Chooser Home Replace</strong>: Home Chooser manages the Home button and <strong>Change Home</strong> stays off.</li>
+</ul>
+<p>After installing Home Chooser, open it once. <strong>LG Home</strong> must be selected in Home Chooser before installation; otherwise setup stops until you select it. After installation, open Home Chooser and select <strong>Clean Your TV Home</strong>.</p>
+<p>The desktop installer checks your selection automatically. Choose <strong>Later</strong> to finish without testing the Home button. In this mode, Settings hides the switch for opening Clean Your TV with Home.</p>
+<p><strong>Before removing Clean Your TV, select LG Home in Home Chooser.</strong></p>
+<h2 id="5-check-your-remote">5. Check your remote</h2>
+<ol>
+<li>Open another TV app and briefly press <strong>Home</strong>. Clean Your TV should open. Tell the wizard what you saw; leave the check skipped if you did not test it.</li>
+<li>Check arrows, OK, Back, volume and sound.</li>
+</ol>
+<p><a id="everyday-use-and-recovery"></a></p>
+<h2 id="6-everyday-use-and-recovery">6. Everyday use and recovery</h2>
+<p>If No-root recovery says updates and rollback still need setup, run <code>cytv enable-system-updates</code> on your computer. Select the same saved root SSH connection and confirm. Do not reinstall Home.</p>
+<p>Confirming removal of a personal wallpaper also removes the matching file from the TV’s wallpaper library.</p>
+<p>During recovery, read the Home destination, package evidence and unfinished step separately. If a check is missing, keep the saved connection and follow the next step shown. The diagnostic report includes the same details.</p>
+<p>In the Home grid, roll the Magic Remote wheel to move by row. After scrolling stops, point at a visible tile to start the next wheel gesture from its row; pointing alone does not scroll. In Ribbon, the wheel moves along the strip.</p>
+<p>If setup stops because the TV cannot identify which Root request finished, exit setup. For an earlier unfinished installation, open the recovery options for the saved TV connection.</p>
+<p>Run <code>cytv status --read-only</code> with the saved connection. Enter the SSH password if prompted. This check keeps the profile and recovery records unchanged. If recovery offers to finish with LG Home, choose it to leave Home control off. Otherwise keep the records and do not retry installation.</p>
+<p>To migrate the existing Root startup runtime, turn <strong>Change Home</strong> off and run <code>cytv migrate-root-startup --edition root</code> with the saved Root SSH connection. The application and preferences are kept. Migration stops if an earlier removal has already changed the installation. After completion, turn Change Home on and choose the startup sources in Home settings.</p>
+<p>To open the TV’s notification center from Clean Your TV, choose <strong>Home settings → Advanced → LG Notifications</strong>.</p>
+<p>To pin an HDMI input, select it in <strong>+ / Add app</strong>. Press OK to switch to it. Hold OK to move or hide its tile.</p>
+<p>In <strong>+ / Add app</strong>, press ← from a row to reach the filters. Use ← or → to choose <strong>All</strong>, <strong>Hidden</strong> or <strong>HDMI inputs</strong>, then ↓ to return to the list. To add several tiles, press → on a row, choose <strong>Select multiple</strong> and mark items with OK. You can switch filters without losing your selection. Press → and confirm <strong>Add (N)</strong>, or press Back to cancel.</p>
+<p>In Root, a connected source without a picture can show <strong>No signal</strong> when the TV reports it. Press OK to switch to the input anyway.</p>
+<p>Arrows select tiles; OK opens them; hold OK to reorder. Short Back retains the app’s navigation and exit confirmation. Short Home opens Clean Your TV while Home control is active.</p>
+<p>To edit with short presses, open <strong>Home settings → Tiles and grid → Edit tiles</strong>. Press OK to pick up a tile, move it with the arrows, then press OK to place it. Back cancels the move or exits tile editing.</p>
+<p>If the remote temporarily disconnects, leave Home control on. It reconnects when the TV can read the remote again.</p>
+<p><strong>Press Home three times within two seconds</strong>, releasing between presses, to return to LG Home and stop Home control. This preserves preferences.</p>
+<p>No-root: To restart Home control, open Home Helper, choose Start Helper and confirm. Your saved Home screen choice is kept. Root: turn <strong>Change Home</strong> on in Home settings to resume. <strong>Open LG Home once</strong> opens LG Home once without changing routing. To restore LG Home as the persistent destination, turn <strong>Change Home</strong> off. Do not run both controllers together. If a failure repeats, leave LG Home active. On TVs that show <strong>Restore LG Home</strong>, this action makes LG Home the default.</p>
+<p>If Home Helper is stopped, you can also choose <strong>Start Helper</strong> in the Home screen or Screensaver settings. The panel checks whether Helper is running. It can show that Helper is running while Home control status is still unavailable.</p>
+<p>On TVs where LG Home opens as a panel, turning Root <strong>Change Home</strong> on or off may briefly restart the TV interface. After a restart or failure, open Clean Your TV and turn <strong>Change Home</strong> on again to resume. LG Home remains available.</p>
+<p>To free space after rolling back Home, open <strong>Settings → Themes</strong>, choose <strong>Remove</strong> next to the unavailable downloaded theme, and confirm.</p>
+<h2 id="need-help">Need help?</h2>
+<p>To search the desktop installer’s operation details, press <strong>Ctrl+F</strong> (<strong>⌘F</strong> on Mac) and type a word or error code. Enter moves to the next match, Shift+Enter to the previous one. Esc clears the search.</p>
+<p>If the first Developer Mode sign-in was interrupted during No-root removal, review recovery options on the same computer for the same saved TV. If prompted, enable Key Server and enter the current TV passphrase. For <code>ssh-key-file</code>, check access to the original local key and keep the profile.</p>
+<p>If No-root setup stops with a Ribbon warning, keep your current setup or use an installer with a newer version of Home. To reinstall the same version, first complete a separate CYTV uninstall. This erases your CYTV preferences and pairing.</p>
+<p>If you see <code>ssh-identity-changed</code>, stop and verify the TV’s SSH key. <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#ssh-identity-changed">Recovery after an SSH key change</a></p>
+<p>For your own No-root TV after a factory reset, choose <strong>Reconnect after factory reset</strong> when the installer reports a changed key. Follow the prompts on your trusted home network. The installer keeps the previous profile and removal record.</p>
+<p>If setup is unfinished on desktop, choose <strong>Review recovery options</strong> on the result screen and <strong>Continue</strong> at <strong>Check recovery options?</strong>. The wizard uses the same saved TV connection. For No-root, use <strong>Check TV status</strong> first if the package result is unknown and that button is offered. Confirm the offered change separately. If setup stays blocked, keep the saved connection and recovery data.</p>
+<p>If the No-root installer says the TV is asleep, turn it on with the remote and wait for the Home screen. Choose <strong>Review recovery options</strong> and confirm <strong>Finish No-root configuration?</strong> if offered. This reuses the installed packages.</p>
+<p>In the CLI, starting without a subcommand means installation. If it redirects an unfinished installation to Recovery, it shows a separate <code>cytv uninstall</code> command. To remove CYTV, exit recovery and run that command using the same executable, saved TV connection and any custom <code>--data-dir</code> option. Confirm removal separately; it also removes installed No-root Home/Helper and saved preferences.</p>
+<p>If No-root offers <strong>Retry storage check</strong>, choose it to repeat the read-only check on the same TV. Confirm installation separately after the check passes. If the installer finds an unfinished operation, use <strong>Review recovery options</strong>.</p>
+<p>In No-root Home button diagnostics on desktop or Android, choose the usual Home press or the symptom you want to record: Home from Live TV, Back when exiting an app, the first Home after standby, or audio under full-screen Home. Set up the starting screen, wait for the prompt, then use the remote as directed. Choose what you saw and heard and save the report.</p>
+<p>If the desktop installer verifies the packages but Home doesn’t open Clean Your TV, choose <strong>Home button diagnostics</strong> for No-root or <strong>Check TV status</strong> for Root on the results screen. No-root shows your recorded result. Use <strong>Save diagnostic report</strong> to keep a copy.</p>
+<p>To keep a copy on desktop, select <strong>Save diagnostic report…</strong> on the result screen. For help, choose <strong>Open an issue</strong> to review the draft, then <strong>Copy draft</strong> and <strong>Open issue form</strong>. Paste the draft text into <strong>What is visible now?</strong> and attach the saved JSON file under <strong>Saved diagnostic report</strong> if available.</p>
+<p>When asking for help, include the operation and phase shown on the result screen and the last check that passed. If you ran Doctor after setup stopped, its result describes that check. The draft lists the earlier setup failure separately.</p>
+<p><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/FEEDBACK.md">Report a problem</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md">Detailed recovery</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/MAINTENANCE.md">Update or remove</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/LANGUAGES.md">Other languages</a></p>
+<h3 id="straightforward-removal">Straightforward removal</h3>
+<p>Choose <strong>Uninstall Clean Your TV</strong> in Maintenance with the same saved TV connection. Confirm once. Removal deletes known project apps and files that are present and skips absent items, including after a partial installation.</p>
+<p>If Root setup shows recovery for an earlier No-root removal and Developer Mode SSH is unavailable, choose <strong>Uninstall Clean Your TV</strong> with the saved Root connection and confirm full removal. Start Root setup separately after removal is verified.</p>
+<p>When asked, disconnect the TV from power, reconnect it, wait for the network. Standby or Quick Start is not a full restart; CYTV does not restart the TV automatically. If cleanup requires Root access, use your existing Root connection to the same TV. Without existing Root access, cleanup remains incomplete. If the TV is busy, wait and retry. Success appears only after final cleanup is verified. Keep your keys and original reports. The emergency controls and sharing consent above still apply.</p>
+<p>If the desktop installer waits for the TV, choose <strong>Continue removal</strong> when it appears. Choose <strong>Cancel</strong> to stop waiting or <strong>Try again</strong> to check manually.</p>
+<p>If <strong>Return to LG Home</strong> appears on the removal screen, choose it. Once the installer verifies the restoration, select <strong>Continue removal</strong>. Choosing <strong>Return to LG Home</strong> directly from Maintenance keeps the apps installed.</p>
+<p>If the installer cannot verify removal, final cleanup, TV controls or the package result, or reports changed project paths, choose <strong>Review recovery options</strong> with the original saved connection. Confirm continuation separately if the installer offers it. If No-root installation recovery offers <strong>Check TV status</strong>, choose it and keep the recovery data.</p>
+<p>If the installer cannot verify the requested full restart, save and attach its diagnostic report. Keep the saved connection and recovery data. Do not keep repeating power cycles or clear the unfinished operation manually.</p>
+<p>When the desktop result shows <strong>Clean Your TV removal is verified.</strong>, choose <strong>Close</strong> to finish or <strong>Set up my TV</strong> to start a new setup on the same TV with the same edition and connection.</p>
+<p><strong>Reinstall Root:</strong> Choose <strong>Set up my TV → Root</strong> with the saved connection and confirm <strong>Reinstall Root?</strong>. The installer restores LG Home and fully removes Clean Your TV, including its updaters, Home Helper and saved preferences. After verified removal, it installs and activates the packages and Root runtime bundled with that installer. Other TV apps and existing root/SSH access are preserved.</p>
+<p>If SSH disconnects during removal, leave the desktop installer open. It will try to reconnect to the same TV and check what remains. Once it verifies complete removal, the reinstallation continues automatically.</p>
+<p>If the installer still can’t confirm removal, stop. Keep the saved connection and recovery data. Use <strong>Review recovery options</strong> to check the next step before confirming any further removal. In the same installer, <strong>Continue Root reinstallation</strong> can resume removal immediately. After it verifies removal, choose <strong>Continue Root installation</strong>. <strong>Uninstall Clean Your TV</strong> alone never starts another installation. A reinstallation preselects the Home button choice you use now.</p>
+<p>If setup asks you to restore LG Home first, choose <strong>Maintenance → Return to LG Home</strong> with the same Root connection. Wait for confirmation and start setup again.</p>
+<p>If the wizard requests a full restart during cleanup, disconnect the TV from power, reconnect it and turn it on. Once it has started, choose <strong>I restarted the TV — check and continue</strong>.</p>
+<h3 id="adjust-lg-settings-and-finish-a-root-rollback">Adjust LG settings and finish a Root rollback</h3>
+<p>In the desktop installer, open <strong>Maintenance → Advanced → Adjust LG settings (Debloat)</strong> with your saved TV connection. Select the settings you want to change, choose <strong>Apply selected settings</strong>, then review the results. If an earlier operation is unresolved, choose <strong>Review recovery options</strong> with its original saved connection first.</p>
+<ul>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#continue-interrupted-root-setup-on-lg-c3">Continue interrupted Root setup on LG C3</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#interrupted-standalone-root-update">Interrupted Root update</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#standalone-root-updater-rollback-readiness">Root Updater</a></li>
+<li><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/RECOVERY.md#root-system-rollback-readiness-candidate">Root System Updater</a></li>
+</ul>
+<!-- Legacy anchors retained for existing links. Detailed references: -->
+<p><a id="optional-python-for-root-in-v110"></a>
+<a id="lg-firmware-blocking-in-120"></a>
+<a id="new-in-130-guided-desktop-recovery"></a>
+<a id="new-in-130--12"></a>
+<a id="unreleased-candidate-hdmi-sound-recovery-root"></a>
+<a id="themes-154"></a>
+<a id="settings-categories-unpublished-candidate"></a>
+<a id="automatic-graphics-resolution-candidate"></a>
+<a id="updates-and-removal"></a>
+<a id="help-and-further-reading"></a>
+<a id="themes"></a>
+<a id="settings-categories-154"></a>
+<a id="automatic-graphics-resolution-160"></a>
+<a id="storage-space"></a></p>
+<p><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/COMPATIBILITY.md">Requirements</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/CONTROLS.md">Remote controls</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/THEMES.md">Themes</a> · <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/UPDATES.md">Updates</a>.</p>
+<p><a id="unreleased-candidate-older-tv-nodejs"></a>
+<a id="older-tv-nodejs-published-v1120"></a>
+<a id="straightforward-removal-v1110"></a></p>
+<h2 id="settings">Settings</h2>
+<p>Open <strong>Home settings → Screensaver</strong> to see where and when it starts automatically. Pick <strong>Clock only</strong> for time and date on a dark background, or choose another background and use <strong>Show clock and date</strong>. In <strong>Ambient glow</strong>, the clock changes style every 15 minutes. The glow and clock dim from 23:00 to 06:00 TV time. Select <strong>Preview screensaver</strong> to see it full screen. Press <strong>Back</strong> on the remote to return to the preview button. The screensaver is on by default when there is no saved preference.</p>
+<p>Under <strong>Settings → Tiles and grid</strong>, turn on <strong>Sort by most used</strong> to bring apps you launch often to the top of the grid. The dock keeps its order. Hold OK to edit in manual order, including moving a tile to Hide. Turn the switch off to return to your manual order. You can also choose this at the end of the cytv installer’s Settings step.</p>
+<p>Use ↑ ↓ to choose a category and → or OK to enter it. ← returns to categories; Back returns there first, then closes settings. Within a section, returning from categories restores the last available control. In Columns, arrows follow the three-column grid. In Language, entry focuses the selected language.</p>
+<p>In <strong>Themes</strong>, press Right to enter the installed theme cards. Press OK on a card to apply it. Choose <strong>Add theme</strong> to receive a theme from your computer or enter its ID.</p>
+<p>In <strong>Theme showcase</strong>, an arrow between versions marks an update. Before removing a copy of Minimal, check its version and source. <strong>Original</strong> is from @invrnt and <strong>Fork</strong> is from @razdva122.</p>
+<p>In <strong>Settings → Home button → Clock format</strong>, choose <strong>Automatic (TV locale)</strong>, <strong>12-hour</strong>, or <strong>24-hour</strong>.</p>
+<p>In No-root, open <strong>Settings → Home button → Stay on HDMI or Live TV when the TV wakes</strong>.</p>
+<p>If your TV wakes from standby already showing a game console, Live TV, or another input, that screen stays open. The Home button works as usual. The setting is off by default.</p>
+<p>If No-root cannot read Home status, choose Try again. The unavailable control does not mean Home routing is off. Under Wallpapers, upload a personal image from a phone or CYTV; quality and dimming appear when a wallpaper is available. Removing a personal wallpaper asks for confirmation; Cancel keeps it.</p>
+<h2 id="weather">Weather</h2>
+<p>Open Settings → Weather, below Wallpapers. If you have no saved city, Home estimates it from your internet connection when weather is on. To choose it yourself, open City → Manual, search, and select the correct region and country. A VPN may change the automatic result; if the city is missing or wrong, use manual search. The detected or selected city is shown in settings. Choose °C / m/s or °F / mph and an available format: Compact, Now, In detail or 4 days. The preview follows your theme; Example means sample data. Liquid Glass supports Compact only. Ribbon and Atmosphere do not show weather. Turning weather off stops requests and hides city, units and format controls; source selection remains available. During an outage recent data can remain temporarily; after a longer outage weather disappears until it can refresh.</p>
+<p>Choose the forecast provider: Auto, MET Norway or Open-Meteo. Auto starts with MET Norway, tries Open-Meteo once on failure, then reuses the last successful source and cached data. Manual selection never switches sources automatically. New settings use Auto; previously saved settings without a provider keep Open-Meteo. The actual source appears in settings. Availability depends on your network. MET refreshes no more often than every three hours; cached data expires after six hours. Missing fields are hidden: MET does not provide feels-like temperature or precipitation probability. Daily ranges summarize forecast points, not measured extremes.</p>
+<p>Forecast coordinates go to api.met.no or api.open-meteo.com; city searches go to geocoding-api.open-meteo.com. Optional automatic city lookup sends your public IP to get.geojs.io. Connections use HTTPS; no API key is needed. Location, source and cache stay on the TV. Data sources includes provider terms and credits, including the Norwegian Meteorological Institute (MET Norway, CC BY 4.0).</p>
+<p>The Data sources button in the Weather heading opens provider and license information.</p>
+<h2 id="iphone-wallpaper-upload">iPhone wallpaper upload</h2>
+<p>Open Settings → Wallpapers → Upload personal wallpaper → Upload from phone and scan the code. Choose a JPG, PNG or HEIC/HEIF photo, crop it, acknowledge the quality limit and send it. Choose Apply on the TV. Safari uses native HEIC support; Chrome, Firefox and other modern browsers use the bundled local decoder when needed. Conversion runs on your phone, without a conversion website. Cancel or choosing another file stops conversion. Input limit: 32 MiB and 50 million pixels; output: at most 1080p and 2 MiB. If conversion fails, try another photo or JPG/PNG. This support is for the phone page, not the Mac file picker.</p>
+<h2 id="set-up-your-clean-your-tv">Set up your Clean Your TV</h2>
+<p>Before choosing a theme, use <strong>Debloat</strong> to select which LG ads, recommendations, privacy settings and notifications to change. The desktop installer preselects the advertising, recommendation, tracking and notification settings. The log upload settings start unchecked. Clear any options you want to keep as they are before clicking <strong>Continue</strong>. Check each result before continuing. If the installer could not read the original value, it cannot save it for an automatic undo. Choose <strong>Skip Debloat</strong> to keep your current settings.</p>
+<p>If the TV rejects a setting, follow the <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/PRIVACY.md">privacy steps for your LG generation</a>. You can also <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/PRIVACY-DNS.md">filter DNS without root</a> or <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/CYTV-NETWORK.md">check which services CYTV contacts</a>.</p>
+<p>Both editions can turn off LG promotional streams when the TV exposes the setting.</p>
+<p>In the Privacy group, you can select debug log uploads and fault log uploads to LG separately. Each is skipped if its original value cannot be read. No-root firmware may reject a change. Some TVs enable debug uploads again at startup, so check the setting after restarting.</p>
+<p>To undo one change while keeping CYTV installed, open Debloat in Maintenance with the same saved TV connection. Select a saved setting, review its original value and confirm. To stop LG Channels starting automatically on supported TVs, open All Settings → General → Channels → Auto Start LG Channels and choose Off.</p>
+<p>In the Root edition, open Maintenance → Debloat → Ad and tracking domain blocking. Choose On to block selected advertising and tracking hostnames on this TV, or Off to restore the original hosts file. Other apps may still show ads. Check this setting again after a Root update.</p>
+<p>During removal, you can choose to restore the saved original Debloat settings. If you skip restoration, removal continues with those settings as they are.</p>
+<p>After successful installation, choose Classic, Liquid Glass or Ribbon and turn Home weather on or off. Ribbon does not support weather; Liquid Glass uses the compact format. Weather can find an approximate city through your internet connection; change it later in Home settings.</p>
+<p>No-root with Developer Mode offers optional auto-renewal; keep monitoring the official timer. New No-root installations through existing root SSH hide the Developer Mode tab. Root offers LG firmware update blocking through Homebrew Channel, including security updates; a real restart through Homebrew Channel is required. This is separate from CYTV updates.</p>
+<p>Choose Keep current settings to skip customization. The mode switch shows its current On/Off state. Unchanged mode settings are kept. Root reinstallation still removes saved CYTV preferences as described above. Check the chosen appearance on the TV; an optional setting reported as unconfirmed needs checking in Home settings before retrying.</p>
+<h2 id="updates-on-a-rooted-tv">Updates on a rooted TV</h2>
+<p>If Root shows only <strong>Software updates → Recovery</strong>, open it to check the status and available recovery options. Updates from the TV are unavailable in this setup.</p>
+<p>If a self-updating System Updater has been set up, use <strong>Software updates → Open update center → Update all</strong> for Root or No-root on a rooted TV. Keep the TV powered on until it finishes. To repair only the updater, open Home and choose <strong>Software updates → Open update center → Recovery → Reinstall System Updater</strong>; Home and your settings stay unchanged. No-root without root still uses the computer installation method. For a No-root update that includes Ribbon, use this complete update or the computer installer. An older standalone Home Updater may report that the signed update is unavailable.</p>
+<ul>
+<li>If the installer showed <strong>Root (experimental)</strong>, skip TV updates and System Updater setup. Changing versions requires a fresh installation. On your computer, confirm <strong>Reinstall Root?</strong> only if you accept losing your CYTV settings.</li>
+<li>For standard Root, use <strong>Update all</strong> only when the button is enabled and the update includes <strong>Home control runtime</strong>.</li>
+<li>The older standalone <strong>Root Updater</strong> updates only Home. For a full update of standard Root, <a href="https://github.com/Razdva122/clean-your-tv-lg-webos/blob/main/docs/UPDATES.md#update-an-older-root-installation-from-a-computer">prepare System Updater</a> before choosing <strong>Update Root from this computer</strong>.</li>
+</ul>
+<p>Stop if you’re unsure which installation you have, the update is unavailable or recovery is pending. On your computer, choose <strong>Maintenance → Check TV status</strong> with the saved connection.</p></article></div></main><footer class="site-footer"><a class="footer-mark" href="/en/" aria-label="Clean Your TV"><img src="/assets/logo-dark.svg" alt="Clean Your TV — for LG webOS" width="250" height="70" loading="lazy"></a><p>An independent open-source project for LG webOS. Not affiliated with LG.</p><div><a href="https://github.com/Razdva122/clean-your-tv-lg-webos">Source on GitHub</a><a href="/en/help/">Help and recovery</a><a href="/en/articles/">Articles</a><a href="https://github.com/Razdva122/clean-your-tv-lg-webos/releases/latest">Published downloads</a></div></footer></body></html>

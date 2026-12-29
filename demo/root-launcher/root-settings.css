@@ -1,0 +1,273 @@
+#renewalPanel,
+.root-settings,
+#updatePanel {
+  font-family:
+    Outfit, 'CYTV NotoSans', 'CYTV NotoSansDevanagari', 'CYTV NotoSansSC',
+    'CYTV NotoSansTC', 'CYTV NotoSansKR', sans-serif;
+}
+
+.settings-firmware button {
+  width: 100%;
+  text-align: left;
+  margin-top: 12px;
+}
+
+.root-firmware .home-routing-actions {
+  flex-wrap: wrap;
+}
+
+.root-firmware .home-routing-actions .home-routing-switch {
+  flex-basis: 100%;
+  margin: 0 0 18px;
+}
+
+.root-firmware .home-routing-actions > :not(:first-child) {
+  margin-left: 0;
+  margin-right: 18px;
+}
+
+.root-firmware .settings-status {
+  min-height: 32px;
+}
+
+.root-firmware .root-settings-card {
+  width: 1120px;
+}
+
+.settings-beta {
+  font-size: 19px;
+  color: #efd49a;
+}
+
+/* A remote-friendly audio subpanel keeps the main settings card compact. */
+
+.root-audio .root-settings-card {
+  width: 1120px;
+  max-height: 90vh;
+  overflow: auto;
+}
+
+.root-audio .renewal-actions {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.root-audio .renewal-actions button {
+  min-height: 64px;
+}
+
+.root-audio .home-routing-switch {
+  flex-basis: 100%;
+  text-align: left;
+  margin-top: 16px;
+  margin-bottom: 18px;
+}
+
+.root-audio .settings-status {
+  min-height: 56px;
+}
+
+@media (max-height: 800px) {
+  .root-audio .root-settings-card {
+    padding: 24px 32px;
+  }
+  .root-audio h1 {
+    font-size: 34px;
+  }
+  .root-audio p {
+    font-size: 21px;
+  }
+  .root-audio .renewal-actions button {
+    font-size: 22px;
+    min-height: 56px;
+  }
+  .root-audio .home-routing-switch {
+    margin-top: 10px;
+    margin-bottom: 12px;
+  }
+}
+
+.root-audio .home-routing-switch {
+  position: relative;
+  padding-right: 128px;
+}
+
+/* Source preferences remain visible when Home control is unavailable. */
+.startup-sources {
+  margin-top: 24px;
+  border-top: 1px solid #414650;
+  padding-top: 20px;
+}
+.startup-sources h3 {
+  font-size: 25px;
+  margin: 0 0 12px;
+}
+.startup-source-actions {
+  display: flex;
+  align-items: stretch;
+}
+.startup-source-actions .home-routing-switch {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 88px;
+  margin: 0 12px 0 0;
+  padding-right: 118px;
+  text-align: left;
+}
+.startup-source-actions .home-routing-switch:last-child {
+  margin-right: 0;
+}
+@media (max-width: 700px) {
+  .startup-source-actions {
+    display: block;
+  }
+  .startup-source-actions .home-routing-switch {
+    width: 100%;
+    margin: 0 0 12px;
+  }
+}
+.startup-sources[aria-disabled='true'] h3 {
+  color: #aab3be;
+}
+.startup-sources[aria-disabled='true'] .home-routing-switch {
+  opacity: 0.5;
+  cursor: default;
+}
+@media (max-height: 800px) and (min-width: 701px) {
+  .root-settings .settings-home .home-routing-actions {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .root-settings
+    .settings-workspace
+    .settings-home
+    .home-routing-actions
+    > button {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    margin: 0 0 0 12px;
+  }
+  .root-settings
+    .settings-workspace
+    .settings-home
+    .home-routing-actions
+    > button:first-child {
+    margin-left: 0;
+  }
+  .startup-sources {
+    margin-top: 16px;
+    padding-top: 12px;
+  }
+  .startup-sources h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+  }
+  .startup-source-actions .home-routing-switch {
+    min-height: 76px;
+    font-size: 20px;
+    padding: 12px 104px 12px 16px;
+  }
+  .startup-source-actions .home-routing-switch:before {
+    right: 16px;
+    width: 64px;
+  }
+  .startup-source-actions .home-routing-switch:after {
+    right: 48px;
+  }
+  .startup-source-actions .home-routing-switch[aria-checked='true']:after {
+    right: 24px;
+  }
+}
+
+.cytv-post-install .root-settings-card {
+  width: 1120px;
+  max-width: 87vw;
+  max-height: 86vh;
+  overflow: auto;
+}
+
+.cytv-post-install .renewal-actions {
+  flex-wrap: wrap;
+}
+
+.cytv-post-install .renewal-actions button {
+  margin: 6px 12px 6px 0;
+}
+
+.cytv-setup-settings {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 16px -8px 24px;
+}
+
+.cytv-setup-settings > div {
+  width: 50%;
+  box-sizing: border-box;
+  padding: 5px 8px;
+}
+
+.cytv-setup-settings button {
+  width: 100%;
+  text-align: left;
+}
+
+.cytv-setup-settings button[aria-checked='true'],
+.cytv-post-install button[aria-pressed='true'] {
+  box-shadow: inset 5px 0 0 #90cfad;
+}
+
+.cytv-setup-settings span {
+  display: block;
+  color: #c9cbd3;
+  margin: 4px 12px 6px;
+}
+
+.cytv-post-install .root-settings-card {
+  border: 1px solid #485872;
+  background: #17202d;
+}
+.cytv-post-install .cytv-setup-main-actions {
+  margin-top: 20px;
+}
+.cytv-post-install .cytv-setup-main-actions button {
+  min-height: 72px;
+  background: #263750;
+  border: 1px solid #546b8b;
+}
+.cytv-post-install .cytv-setup-main-actions button:last-child {
+  background: transparent;
+}
+.cytv-setup-themes {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 16px -7px 8px;
+}
+.cytv-setup-themes button {
+  flex: 1;
+  display: block;
+  min-width: 150px;
+  margin: 0 7px 8px;
+  padding: 6px 8px 10px;
+  text-align: left;
+  background: #223149;
+}
+.cytv-setup-themes button img {
+  display: block;
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 9px;
+}
+.cytv-setup-themes button img[hidden] {
+  display: none;
+}
+.cytv-post-install .cytv-setup-settings {
+  max-height: 48vh;
+  overflow: auto;
+  margin-bottom: 14px;
+}
+.cytv-post-install .root-settings-card button:focus {
+  outline: 3px solid #a7caff;
+  outline-offset: 2px;
+}
