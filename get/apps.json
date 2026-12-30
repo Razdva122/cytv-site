@@ -15,7 +15,7 @@
       "id": "click.cytv.setup",
       "manifestUrl": "https://cytv.click/get/no-root.json",
       "requirements": {
-        "webosRelease": ">=9.0"
+        "webosRelease": ">=4.0"
       },
       "shortDescription": "<p>For TVs without root. Install Home and Helper through Homebrew Channel.</p>",
       "title": "CYTV No-root Setup"

@@ -2,15 +2,15 @@
   "appDescription": "Install Home and Helper through Homebrew Channel, then approve LG pairing.",
   "iconUri": "https://cytv.click/get/no-root.png",
   "id": "click.cytv.setup",
-  "installedSize": 318770,
+  "installedSize": 318953,
   "ipkHash": {
-    "sha256": "35546a68bf0f710faee551df4f1cf40d70a2aaea2f983aeb5b4b925ec5ff2820"
+    "sha256": "7e1d84e0651dbd746807e8a11ba3d44c5ec903089537f488f1d96a409309e15d"
   },
-  "ipkSize": 109842,
-  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.38.3/click.cytv.setup_1.0.7_all.ipk",
+  "ipkSize": 109954,
+  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.39.0/click.cytv.setup_1.0.8_all.ipk",
   "rootRequired": false,
   "sourceUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos",
   "title": "CYTV No-root Setup",
   "type": "web",
-  "version": "1.0.7"
+  "version": "1.0.8"
 }

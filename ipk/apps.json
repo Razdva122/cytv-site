@@ -5,7 +5,7 @@
       "id": "click.cytv.home",
       "manifestUrl": "https://cytv.click/ipk/home.json",
       "requirements": {
-        "webosRelease": ">=9.0"
+        "webosRelease": ">=4.0"
       },
       "shortDescription": "<p>Install CYTV Home first, then return to CYTV No-root Setup.</p>",
       "title": "1. CYTV Home"
@@ -15,7 +15,7 @@
       "id": "click.cytv.helper",
       "manifestUrl": "https://cytv.click/ipk/helper.json",
       "requirements": {
-        "webosRelease": ">=9.0"
+        "webosRelease": ">=4.0"
       },
       "shortDescription": "<p>Install after CYTV Home. Open Helper to approve LG pairing.</p>",
       "title": "2. CYTV Helper"
