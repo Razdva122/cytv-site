@@ -4,13 +4,13 @@
   "id": "click.cytv.setup",
   "installedSize": 318953,
   "ipkHash": {
-    "sha256": "7e1d84e0651dbd746807e8a11ba3d44c5ec903089537f488f1d96a409309e15d"
+    "sha256": "96f5c5763cf69f27f6e3540f587b590aede44ad28aff20d3c4c153c547f9bb6f"
   },
   "ipkSize": 109954,
-  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.39.0/click.cytv.setup_1.0.8_all.ipk",
+  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.40.0/click.cytv.setup_1.0.9_all.ipk",
   "rootRequired": false,
   "sourceUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos",
   "title": "CYTV No-root Setup",
   "type": "web",
-  "version": "1.0.8"
+  "version": "1.0.9"
 }

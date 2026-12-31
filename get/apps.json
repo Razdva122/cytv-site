@@ -1,23 +1,25 @@
 {
   "packages": [
     {
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/Razdva122/clean-your-tv-lg-webos/v1.40.0/homebrew/catalog/root.html",
       "iconUri": "https://cytv.click/get/root.png",
       "id": "click.cytv.installer",
       "manifestUrl": "https://cytv.click/get/root.json",
       "requirements": {
         "webosRelease": ">=5.0"
       },
-      "shortDescription": "<p>For rooted TVs. Install Clean Your TV and configure the Home button.</p>",
+      "shortDescription": "<p>Set up a custom Home screen on an already rooted LG TV (webOS 5+).</p>",
       "title": "CYTV Root Setup"
     },
     {
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/Razdva122/clean-your-tv-lg-webos/v1.40.0/homebrew/catalog/no-root.html",
       "iconUri": "https://cytv.click/get/no-root.png",
       "id": "click.cytv.setup",
       "manifestUrl": "https://cytv.click/get/no-root.json",
       "requirements": {
         "webosRelease": ">=4.0"
       },
-      "shortDescription": "<p>For TVs without root. Install Home and Helper through Homebrew Channel.</p>",
+      "shortDescription": "<p>Set up Home without root. Keep LG Developer Mode active (webOS 4+).</p>",
       "title": "CYTV No-root Setup"
     }
   ]

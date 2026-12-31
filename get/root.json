@@ -2,15 +2,15 @@
   "appDescription": "Install Clean Your TV on an already-rooted TV. Setup offers the No-root edition when Root is incompatible and No-root checks pass. Installer updates are separate from product updates.",
   "iconUri": "https://cytv.click/get/root.png",
   "id": "click.cytv.installer",
-  "installedSize": 129395442,
+  "installedSize": 129414483,
   "ipkHash": {
-    "sha256": "7edca6a3232190536bafac43f2fbd37d13749e5cf5cb0c3bc752ff3b0582fffc"
+    "sha256": "96f6ee0f5ee4d905cff34838314a68fc342fb33193777b819e5529691574ad2b"
   },
-  "ipkSize": 122618820,
-  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.39.0/click.cytv.installer_1.0.6_all.ipk",
+  "ipkSize": 122628478,
+  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.40.0/click.cytv.installer_1.0.7_all.ipk",
   "rootRequired": true,
   "sourceUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos",
   "title": "CYTV Root Setup",
   "type": "web",
-  "version": "1.0.6"
+  "version": "1.0.7"
 }
