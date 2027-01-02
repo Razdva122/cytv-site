@@ -1,16 +1,16 @@
 {
-  "appDescription": "First install: open Helper and approve LG pairing. Updating Helper: fully restart the TV to load the new version.",
+  "appDescription": "Open Helper and approve LG pairing.",
   "iconUri": "https://cytv.click/ipk/helper.png",
   "id": "click.cytv.helper",
-  "installedSize": 6410723,
+  "installedSize": 6418228,
   "ipkHash": {
-    "sha256": "218724f571a9b8c312f07883ebe97e232286700b6d55953c31bdb7d1d08c7f56"
+    "sha256": "eb7c2c55125f52e98b1f15f20cf3c1d3cb7039c7157c4093310e5500a956347e"
   },
-  "ipkSize": 538162,
-  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.40.0/click.cytv.helper_0.11.32_arm.ipk",
+  "ipkSize": 540184,
+  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.41.0/click.cytv.helper_0.12.0_arm.ipk",
   "rootRequired": false,
   "sourceUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos",
-  "title": "2. CYTV Helper",
+  "title": "3. CYTV Helper",
   "type": "native",
-  "version": "0.11.32"
+  "version": "0.12.0"
 }

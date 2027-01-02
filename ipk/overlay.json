@@ -1,0 +1,16 @@
+{
+  "appDescription": "Ribbon panel for the matching No-root CARD build.",
+  "iconUri": "https://cytv.click/ipk/overlay.png",
+  "id": "click.cytv.overlay",
+  "installedSize": 321155,
+  "ipkHash": {
+    "sha256": "a4f950d385862c54d1dccd53aef5e71e79a8e14d3a8306b23d8a16643bb4d9fe"
+  },
+  "ipkSize": 108496,
+  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.41.0/click.cytv.overlay_1.31.0_all.ipk",
+  "rootRequired": false,
+  "sourceUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos",
+  "title": "2. CYTV Overlay",
+  "type": "web",
+  "version": "1.31.0"
+}

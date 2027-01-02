@@ -1,16 +1,16 @@
 {
-  "appDescription": "Install Home, then install and open 2. CYTV Helper.",
+  "appDescription": "Install Home, Overlay and Helper before opening Helper.",
   "iconUri": "https://cytv.click/ipk/home.png",
   "id": "click.cytv.home",
-  "installedSize": 38812177,
+  "installedSize": 38796619,
   "ipkHash": {
-    "sha256": "d7e6ec9594e67803498a033bb08b48b4c4e8e6d04a8d7d4b6c95430fdc5db2bf"
+    "sha256": "cb0f86f32039b6fad7bb0a649bdcad298be426b38f74a8f536ab255bf793a60c"
   },
-  "ipkSize": 32821984,
-  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.40.0/click.cytv.home_1.30.0_all.ipk",
+  "ipkSize": 32816740,
+  "ipkUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos/releases/download/v1.41.0/click.cytv.home_1.31.0_all.ipk",
   "rootRequired": false,
   "sourceUrl": "https://github.com/Razdva122/clean-your-tv-lg-webos",
   "title": "1. CYTV Home",
   "type": "web",
-  "version": "1.30.0"
+  "version": "1.31.0"
 }

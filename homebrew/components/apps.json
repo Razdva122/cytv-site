@@ -11,14 +11,24 @@
       "title": "1. CYTV Home"
     },
     {
+      "iconUri": "https://cytv.click/ipk/overlay.png",
+      "id": "click.cytv.overlay",
+      "manifestUrl": "https://cytv.click/ipk/overlay.json",
+      "requirements": {
+        "webosRelease": ">=4.0"
+      },
+      "shortDescription": "<p>Install after CYTV Home, before Helper.</p>",
+      "title": "2. CYTV Overlay"
+    },
+    {
       "iconUri": "https://cytv.click/ipk/helper.png",
       "id": "click.cytv.helper",
       "manifestUrl": "https://cytv.click/ipk/helper.json",
       "requirements": {
         "webosRelease": ">=4.0"
       },
-      "shortDescription": "<p>Install after CYTV Home. Open Helper to approve LG pairing.</p>",
-      "title": "2. CYTV Helper"
+      "shortDescription": "<p>Install after CYTV Home and Overlay. Open Helper to approve LG pairing.</p>",
+      "title": "3. CYTV Helper"
     }
   ]
 }

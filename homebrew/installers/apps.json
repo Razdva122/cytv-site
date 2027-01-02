@@ -1,7 +1,7 @@
 {
   "packages": [
     {
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/Razdva122/clean-your-tv-lg-webos/v1.40.0/homebrew/catalog/root.html",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/Razdva122/clean-your-tv-lg-webos/v1.41.0/homebrew/catalog/root.html",
       "iconUri": "https://cytv.click/get/root.png",
       "id": "click.cytv.installer",
       "manifestUrl": "https://cytv.click/get/root.json",
@@ -12,7 +12,7 @@
       "title": "CYTV Root Setup"
     },
     {
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/Razdva122/clean-your-tv-lg-webos/v1.40.0/homebrew/catalog/no-root.html",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/Razdva122/clean-your-tv-lg-webos/v1.41.0/homebrew/catalog/no-root.html",
       "iconUri": "https://cytv.click/get/no-root.png",
       "id": "click.cytv.setup",
       "manifestUrl": "https://cytv.click/get/no-root.json",
